@@ -1,0 +1,97 @@
+import { useEffect, useState, type ReactNode } from 'react';
+import { Link, NavLink } from 'react-router-dom';
+
+interface LayoutProps {
+  children: ReactNode;
+}
+
+export function Layout({ children }: LayoutProps) {
+  const [isOnline, setIsOnline] = useState<boolean>(() =>
+    typeof navigator !== 'undefined' ? navigator.onLine : true
+  );
+
+  useEffect(() => {
+    const handleOnline = () => setIsOnline(true);
+    const handleOffline = () => setIsOnline(false);
+    window.addEventListener('online', handleOnline);
+    window.addEventListener('offline', handleOffline);
+    return () => {
+      window.removeEventListener('online', handleOnline);
+      window.removeEventListener('offline', handleOffline);
+    };
+  }, []);
+
+  return (
+    <div className="site-shell">
+      <header className="site-header">
+        <div className="container site-header__inner">
+          <Link to="/" className="brand-link" aria-label="Testimony Worship Home">
+            <span className="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M9 18V6l11-2.5V15.5"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <circle cx="6.5" cy="18" r="2.5" fill="currentColor" />
+                <circle cx="17.5" cy="15.5" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span className="brand-name">Testimony Worship</span>
+          </Link>
+
+          <nav className="site-nav" aria-label="Primary">
+            <NavLink
+              to="/events"
+              className={({ isActive }) =>
+                `nav-link${isActive ? ' nav-link--active' : ''}`
+              }
+            >
+              Events
+            </NavLink>
+            <NavLink
+              to="/songs"
+              className={({ isActive }) =>
+                `nav-link${isActive ? ' nav-link--active' : ''}`
+              }
+            >
+              Songbook
+            </NavLink>
+            {!isOnline && (
+              <span className="offline-badge offline-badge--offline" role="status">
+                Offline Mode
+              </span>
+            )}
+          </nav>
+        </div>
+      </header>
+
+      <main>{children}</main>
+
+      <footer className="site-footer">
+        <div className="container site-footer__inner">
+          <div>
+            <p className="brand-name">Testimony Worship</p>
+            <p className="site-footer__note">
+              A local youth worship &amp; music resource for wards, stakes,
+              multi-stake, and inter-faith gatherings. Not an official website
+              of The Church of Jesus Christ of Latter-day Saints. All song
+              links, sheet music PDFs, and videos point directly to official
+              copyrighted sources.
+            </p>
+          </div>
+          <div className="btn-row">
+            <Link to="/events/springdale-jan-2027" className="btn btn--secondary btn--sm">
+              Springdale Jan 2027
+            </Link>
+            <Link to="/sing/event/springdale-jan-2027" className="btn btn--soft btn--sm">
+              Sing-Along Mode
+            </Link>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}

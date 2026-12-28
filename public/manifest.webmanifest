@@ -1,0 +1,16 @@
+{
+  "name": "Testimony Worship",
+  "short_name": "Testimony Worship",
+  "description": "Youth music & testimony gatherings around the piano — event songbooks, scriptures, and offline sing-along mode.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#9E4F33",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

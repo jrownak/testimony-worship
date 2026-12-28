@@ -1,0 +1,48 @@
+import { Link } from 'react-router-dom';
+import { EVENTS } from '../data/events';
+
+export function EventsPage() {
+  return (
+    <section className="section">
+      <div className="container">
+        <div className="stack-md" style={{ maxWidth: 700, marginBottom: '2.25rem' }}>
+          <p className="eyebrow">Gatherings</p>
+          <h1>Testimony Worship Events</h1>
+          <p className="lead">
+            From casual ward piano nights and stake game-night stations to
+            multi-stake and inter-faith worship gatherings. Each event includes
+            its own setlist, Sing-Along Mode, and printable QR station card.
+          </p>
+        </div>
+
+        <div className="stack-md">
+          {EVENTS.map((ev) => (
+            <article key={ev.slug} className="surface stack-md">
+              <div className="btn-row">
+                <span className="tag tag--accent">{ev.settingType} Event</span>
+                <span className="tag">{ev.dateLabel}</span>
+                <span className="tag tag--sage">{ev.location}</span>
+              </div>
+              <h2>{ev.title}</h2>
+              <p className="muted">{ev.summary}</p>
+              <div className="btn-row">
+                <Link to={`/events/${ev.slug}`} className="btn btn--primary">
+                  View Event &amp; Song List ({ev.songSlugs.length})
+                </Link>
+                <Link to={`/sing/event/${ev.slug}`} className="btn btn--soft">
+                  Open Sing-Along Mode
+                </Link>
+                <Link
+                  to={`/events/${ev.slug}/poster`}
+                  className="btn btn--secondary"
+                >
+                  Printable QR Card
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
