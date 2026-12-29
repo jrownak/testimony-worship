@@ -693,8 +693,8 @@ export const SONGS: Song[] = [
     rightsStatus: 'official-link-only',
     copyright:
       '© 1995 Rocketown Music, LLC (ASCAP). All rights reserved. Lyrics are not hosted publicly; use licensed sources or save a private device-only copy for offline Sing-Along Mode.',
-    youtubeId: 'DtIIFJIxdUw',
-    officialMusicUrl: 'https://www.youtube.com/watch?v=DtIIFJIxdUw',
+    youtubeId: 'Frobrm1t61A',
+    officialMusicUrl: 'https://www.youtube.com/watch?v=Frobrm1t61A',
     officialLyricsUrl:
       'https://www.musicnotes.com/sheetmusic/mtd.asp?ppn=MN0043188',
     sheetMusicLinks: [
@@ -704,9 +704,9 @@ export const SONGS: Song[] = [
         instrument: 'Piano & Voice',
       },
       {
-        label: 'Watch & Listen on YouTube',
-        url: 'https://www.youtube.com/watch?v=DtIIFJIxdUw',
-        instrument: 'Audio / Video',
+        label: 'Official Audio on YouTube',
+        url: 'https://www.youtube.com/watch?v=Frobrm1t61A',
+        instrument: 'Official Audio',
       },
     ],
     scriptures: [
