@@ -14,7 +14,11 @@ export function HomePage() {
           <div className="hero-grid">
             <div className="hero__content">
               <p className="eyebrow">Youth Testimony &amp; Worship Events</p>
-              <h1>Gather in music. Learn the words. Rejoice in Christ.</h1>
+              <h1>
+                <span className="hero__headline-line">Gather in music.</span>
+                <span className="hero__headline-line">Grow in testimony.</span>
+                <span className="hero__headline-line">Rejoice in Christ.</span>
+              </h1>
               <hr className="hero__divider" />
               <p className="lead">
                 Approachable, Christ-centered worship gatherings for Latter-day
