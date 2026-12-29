@@ -36,6 +36,16 @@
         }
       })(window.location);
     </script>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('tw_theme_mode');
+          if (t === 'dark' || (!t && localStorage.getItem('tw_sing_stage_dark') === 'true')) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

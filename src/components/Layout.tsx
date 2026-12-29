@@ -1,11 +1,13 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import { useTheme } from '../hooks/useTheme';
 
 interface LayoutProps {
   children: ReactNode;
 }
 
 export function Layout({ children }: LayoutProps) {
+  const { isDark, toggleTheme } = useTheme();
   const [isOnline, setIsOnline] = useState<boolean>(() =>
     typeof navigator !== 'undefined' ? navigator.onLine : true
   );
@@ -63,6 +65,17 @@ export function Layout({ children }: LayoutProps) {
             >
               Songbook
             </NavLink>
+            <button
+              type="button"
+              className="btn btn--secondary btn--sm"
+              onClick={toggleTheme}
+              aria-pressed={isDark}
+              aria-label={
+                isDark ? 'Switch to Warm Paper theme' : 'Switch to Stage Dark theme'
+              }
+            >
+              {isDark ? 'Warm Paper' : 'Stage Dark'}
+            </button>
             {!isOnline && (
               <span className="offline-badge offline-badge--offline" role="status">
                 Offline Mode

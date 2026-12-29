@@ -40,14 +40,14 @@ export function HomePage() {
             <figure className="hero-art-card">
               <img
                 src={saviorArt}
-                alt="Painterly illustration of Jesus Christ standing in warm golden morning light with welcoming outstretched hands"
+                alt="Soft watercolor illustration of Jesus Christ in warm golden morning light with welcoming outstretched hands"
                 className="hero-art-card__img"
               />
               <figcaption className="hero-art-card__caption">
                 <span className="hero-art-card__quote">
                   “Rejoice in the Lord alway: and again I say, Rejoice.”
                 </span>
-                <span>Philippians 4:4</span>
+                <span className="hero-art-card__ref">— Philippians 4:4</span>
               </figcaption>
             </figure>
           </div>

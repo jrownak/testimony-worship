@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { LocalLyricsDialog } from '../components/LocalLyricsDialog';
 import { getEventBySlug } from '../data/events';
 import { getSongBySlug, SONGS } from '../data/songs';
+import { useTheme } from '../hooks/useTheme';
 import type { Song } from '../types/content';
 import { getLocalLyricsRaw, parseRawLyrics } from '../utils/localLyrics';
 
@@ -11,11 +12,11 @@ interface WakeLockSentinelLike {
 }
 
 const FONT_SIZE_KEY = 'tw_sing_font_rem';
-const STAGE_THEME_KEY = 'tw_sing_stage_dark';
 
 export function SingAlongPage() {
   const { eventSlug, songSlug } = useParams();
   const navigate = useNavigate();
+  const { isDark: darkStage, toggleTheme } = useTheme();
 
   const event = eventSlug ? getEventBySlug(eventSlug) : undefined;
   const playlist: Song[] = useMemo(() => {
@@ -36,9 +37,6 @@ export function SingAlongPage() {
     const saved = Number(window.localStorage.getItem(FONT_SIZE_KEY));
     return Number.isFinite(saved) && saved >= 1.1 && saved <= 2.6 ? saved : 1.55;
   });
-  const [darkStage, setDarkStage] = useState<boolean>(
-    () => window.localStorage.getItem(STAGE_THEME_KEY) === 'true'
-  );
   const [wakeLocked, setWakeLocked] = useState(false);
   const [lyricsModalOpen, setLyricsModalOpen] = useState(false);
   const [revision, setRevision] = useState(0);
@@ -50,10 +48,6 @@ export function SingAlongPage() {
   useEffect(() => {
     window.localStorage.setItem(FONT_SIZE_KEY, String(fontRem));
   }, [fontRem]);
-
-  useEffect(() => {
-    window.localStorage.setItem(STAGE_THEME_KEY, String(darkStage));
-  }, [darkStage]);
 
   // Screen Wake Lock with graceful fallback so phones/tablets stay awake during worship
   useEffect(() => {
@@ -188,7 +182,7 @@ export function SingAlongPage() {
             <button
               type="button"
               className="btn btn--secondary btn--sm"
-              onClick={() => setDarkStage((d) => !d)}
+              onClick={toggleTheme}
               aria-pressed={darkStage}
             >
               {darkStage ? 'Warm Paper' : 'Stage Dark'}
