@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { AdminSetlistPage } from './pages/AdminSetlistPage';
 import { EventDetailPage } from './pages/EventDetailPage';
 import { EventPosterPage } from './pages/EventPosterPage';
 import { EventsPage } from './pages/EventsPage';
@@ -12,7 +13,7 @@ export function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
-        {/* Full-screen distraction-free Sing-Along / Piano Mode */}
+        {/* Full-screen distraction-free Sing-Along Mode */}
         <Route path="/sing/event/:eventSlug" element={<SingAlongPage />} />
         <Route path="/sing/song/:songSlug" element={<SingAlongPage />} />
         <Route path="/sing" element={<SingAlongPage />} />
@@ -32,6 +33,7 @@ export function App() {
                 />
                 <Route path="/songs" element={<SongsPage />} />
                 <Route path="/songs/:songSlug" element={<SongDetailPage />} />
+                <Route path="/admin" element={<AdminSetlistPage />} />
                 <Route path="*" element={<HomePage />} />
               </Routes>
             </Layout>

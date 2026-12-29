@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { EVENTS } from '../data/events';
+import { getEvents } from '../data/events';
 
 export function EventsPage() {
+  const events = getEvents();
   return (
     <section className="section">
       <div className="container">
@@ -17,7 +18,7 @@ export function EventsPage() {
         </div>
 
         <div className="stack-md">
-          {EVENTS.map((ev) => (
+          {events.map((ev) => (
             <article key={ev.slug} className="surface stack-md">
               <div className="btn-row">
                 <span className="tag tag--accent">{ev.settingType} Event</span>

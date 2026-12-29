@@ -1,6 +1,7 @@
 import type { WorshipEvent } from '../types/content';
+import { getEffectiveSetlist } from '../utils/eventSetlists';
 
-export const EVENTS: WorshipEvent[] = [
+const BASE_EVENTS: Omit<WorshipEvent, 'songSlugs'>[] = [
   {
     slug: 'springdale-jan-2027',
     title: 'Springdale Arkansas Stake Youth — New Year Kickoff & Game Night',
@@ -29,40 +30,23 @@ export const EVENTS: WorshipEvent[] = [
         step: 'Part 2',
         title: 'Game Night Piano Station (Come & Go)',
         description:
-          'During the game rotations around the stake center, one station stays warm and unhurried around the piano. Youth can drop in anytime between games to listen, request a favorite Strive to Be song, follow along on their phones, or sing together.',
-        featuredSongSlugs: [
-          'rejoice-in-christ',
-          'your-presence',
-          'how-is-it-done',
-          'i-can-do-all-things',
-          'beautiful-savior',
-          'go-light-your-world',
-          'wonderful',
-          'already-all-i-need',
-          'amazing-grace-my-chains-are-gone',
-          'goodness-of-god',
-          'even-if-it-is-well',
-        ],
+          'During the game rotations around the stake center, one station stays warm and unhurried around the piano. Youth can drop in anytime between games to listen, request a favorite song, follow along on their phones, or sing together.',
       },
     ],
-    songSlugs: [
-      'rejoice-in-christ',
-      'your-presence',
-      'how-is-it-done',
-      'i-can-do-all-things',
-      'beautiful-savior',
-      'go-light-your-world',
-      'wonderful',
-      'already-all-i-need',
-      'amazing-grace-my-chains-are-gone',
-      'goodness-of-god',
-      'even-if-it-is-well',
-    ],
     stationNote:
-      'Listen and learn these songs at home ahead of the evening! Church youth songs and Beautiful Savior include full offline lyrics right here, and third-party worship songs link to official audio and sheet music.',
+      'Listen and learn these songs at home ahead of the evening! Church youth songs and traditional hymns include full offline lyrics right here, and third-party worship songs link to official audio and sheet music.',
   },
 ];
 
+export function getEvents(): WorshipEvent[] {
+  return BASE_EVENTS.map((ev) => ({
+    ...ev,
+    songSlugs: getEffectiveSetlist(ev.slug),
+  }));
+}
+
+export const EVENTS: WorshipEvent[] = getEvents();
+
 export function getEventBySlug(slug: string): WorshipEvent | undefined {
-  return EVENTS.find((ev) => ev.slug === slug);
+  return getEvents().find((ev) => ev.slug === slug);
 }

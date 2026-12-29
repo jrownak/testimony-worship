@@ -113,6 +113,13 @@ export function Layout({ children }: LayoutProps) {
             >
               Sing-Along Mode
             </Link>
+            <Link
+              to="/admin"
+              className="muted"
+              style={{ fontSize: '0.8rem', marginLeft: '0.25rem' }}
+            >
+              Admin
+            </Link>
           </div>
         </div>
       </footer>

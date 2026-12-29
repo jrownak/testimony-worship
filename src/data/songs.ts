@@ -1062,6 +1062,888 @@ export const SONGS: Song[] = [
       'How can Jesus bring peace ("it is well with my soul") even while a trial is still ongoing?',
     ],
   },
+  {
+    slug: 'glory-to-god-on-high',
+    title: 'Glory to God on High',
+    subtitle: 'From Songs of Devotion',
+    artist: 'The Church of Jesus Christ (feat. Patch Crowe)',
+    album: 'Songs of Devotion (For Everyday Listening)',
+    year: 2020,
+    writers: 'Text: James Allen (1734–1804), alt. · Music: Felice de Giardini, arr. Nik Day & Mitch Davis',
+    keySignature: 'Traditional hymn melody (Italian Hymn) · Modern acoustic arrangement',
+    tempoNote: 'Reverent, soaring praise — Worthy the Lamb',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      'Arrangement © 2020 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial home and church use. This notice must be included on each copy made.',
+    youtubeId: '0pw50CPNTzE',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/manual/songs-of-devotion-for-everyday-listening/glory-to-god-on-high?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/manual/songs-of-devotion-for-everyday-listening/glory-to-god-on-high?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Lyrics & Audio Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/manual/songs-of-devotion-for-everyday-listening/glory-to-god-on-high?lang=eng',
+        instrument: 'Lyrics & Audio',
+      },
+      {
+        label: 'Hymn #67 Sheet Music (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/glory-to-god-on-high?lang=eng',
+        instrument: 'Piano & Voice',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Revelation 5:12',
+        excerpt: 'Worthy is the Lamb that was slain to receive power, and riches, and wisdom, and strength, and honour, and glory, and blessing.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5?lang=eng&id=p12#p12',
+        connection:
+          'Echoed in every verse’s closing refrain: "Worthy the Lamb!"',
+      },
+      {
+        reference: 'Isaiah 53:4',
+        excerpt: 'Surely he hath borne our griefs, and carried our sorrows...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/53?lang=eng&id=p4#p4',
+        connection:
+          'Mirrors the first two verses praising the Savior who bore our sorrows and sin’s tremendous load.',
+      },
+    ],
+    story: [
+      'Blending James Allen’s classic 18th-century hymn text with a fresh arrangement by Nik Day and Mitch Davis (sung by Patch Crowe), "Glory to God on High" invites heaven and earth to unite in praising the Lamb of God.',
+      'Its clear, timeless verses make it effortless for groups of all ages and faith backgrounds to sing together with strength and reverence.',
+    ],
+    reflectionPrompts: [
+      'What makes Jesus Christ worthy of our praise today?',
+      'Which line of this hymn stands out most to you when you think about what the Savior has done for you?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'Glory to God on high!',
+          "Let heav'n and earth reply.",
+          'Praise ye His name.',
+          'His love and grace adore,',
+          'Who all our sorrows bore.',
+          'Sing aloud evermore:',
+          'Worthy the Lamb!',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'Jesus, our Lord and God,',
+          "Bore sin's tremendous load.",
+          'Praise ye His name.',
+          'Tell what His arm has done,',
+          'What spoils from death He won.',
+          'Sing His great name alone:',
+          'Worthy the Lamb!',
+          'Worthy the Lamb!',
+        ],
+      },
+      {
+        section: 'Verse 3',
+        lines: [
+          'Let all the hosts above',
+          'Join in one song of love,',
+          'Praising His name.',
+          'To Him ascribed be',
+          'Honor and majesty',
+          'Thru all eternity:',
+          'Worthy the Lamb!',
+          'Worthy the Lamb!',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'he-will-be-there',
+    title: "He'll Be There",
+    subtitle: 'From the 2023 I Can Do All Things Youth Album',
+    artist: 'Strive to Be (feat. Connor Austin)',
+    album: 'I Can Do All Things Through Christ: 2023 Youth Album',
+    year: 2023,
+    writers:
+      'Words and music by Connor Austin · Arranged & produced by Connor Austin and Mitch Davis',
+    keySignature: 'Voice & Piano sheet music available on ChurchofJesusChrist.org',
+    tempoNote: 'Warm, reassuring promise of Christ’s nearness',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2023 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'x65KPrsEdQU',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/he-will-be-there?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/he-will-be-there?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Lyrics & Sheet Music (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/he-will-be-there?lang=eng',
+        instrument: 'Piano & Voice',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Deuteronomy 31:6',
+        excerpt: 'Be strong and of a good courage... for the Lord thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/31?lang=eng&id=p6#p6',
+        connection:
+          'Assures us that even when our light runs low or we feel we have nowhere to go, the Savior is right there.',
+      },
+      {
+        reference: 'Doctrine and Covenants 68:6',
+        excerpt: 'Be of good cheer, and do not fear, for I the Lord am with you, and will stand by you.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/68?lang=eng&id=p6#p6',
+        connection:
+          'The Lord’s personal promise to stand beside youth in every season of life.',
+      },
+    ],
+    story: [
+      'Written and performed by Connor Austin for the 2023 youth album, "He’ll Be There" speaks straight to the nights when life feels out of control and our faith feels thin.',
+      'Its unforgettable chorus reminds youth that no matter where we’ve been, turning to Christ brings light into what once was dark—He will always be there for us.',
+    ],
+    reflectionPrompts: [
+      'When has Jesus Christ been there for you in a moment when your light felt low?',
+      'Who in your life might need the reminder this week that the Savior hasn’t forgotten them?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          "In this life, there are things we can't control.",
+          "But there's something you should know.",
+          "You will be all right 'cause He promised we could trust",
+          'In the truth He gave to us.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "When you're feeling down",
+          'And your light runs low,',
+          'Got nowhere to go,',
+          'Then you need Him now.',
+          "Wherever you've been,",
+          'Put your faith in Him.',
+          'When your tears run dry in the cold of the night,',
+          "He'll be there for you.",
+          'And when your blood runs cold and your faith runs low,',
+          "He'll be there for you.",
+          "He'll be there for you.",
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'Come to Christ. Do the things He did,',
+          'while you Live the way He lived.',
+          "Feel His light. When you change what's in your heart.",
+          'Make it bright, what once was dark.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "When you're feeling down",
+          'And your light runs low,',
+          'Got nowhere to go,',
+          'Then you need Him now.',
+          "Wherever you've been,",
+          'Put your faith in Him.',
+          'When your tears run dry in the cold of the night,',
+          "He'll be there for you.",
+          'And when your blood runs cold and your faith runs low,',
+          "He'll be there for you.",
+          "He'll be there for you.",
+        ],
+      },
+      {
+        section: 'Outro',
+        lines: [
+          'When your tears run dry',
+          'In the cold of the night,',
+          "He'll be there for you.",
+          'And when your blood runs cold',
+          'And your faith runs low,',
+          "He'll be there for you.",
+          "He'll be there for you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'he-will-never-change',
+    title: 'He Will Never Change',
+    subtitle: 'From the 2020 I Will Go and Do Youth Album',
+    artist: 'Strive to Be (feat. Claire Quigley)',
+    album: 'I Will Go and Do: 2020 Youth Album',
+    year: 2020,
+    writers: 'Words and music by Nik Day',
+    keySignature: 'Reverent piano ballad · Sheet music in Gospel Library',
+    tempoNote: 'Reverently — steady anchor in changing times',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2019 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'hJzxErh22GU',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-will-go-and-do-2020-youth-album/he-will-never-change?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-will-go-and-do-2020-youth-album/he-will-never-change?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Lyrics & Audio Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/manual/i-will-go-and-do-2020-youth-album/he-will-never-change?lang=eng',
+        instrument: 'Lyrics & Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Helaman 5:12',
+        excerpt:
+          'It is upon the rock of our Redeemer, who is Christ, the Son of God, that ye must build your foundation; that when the devil shall send forth his mighty winds... it shall have no power over you.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=eng&id=p12#p12',
+        connection:
+          'Direct foundation for the chorus—"He’s the rock that you can stand on when the sand is washed away."',
+      },
+      {
+        reference: 'Hebrews 13:8',
+        excerpt: 'Jesus Christ the same yesterday, and to day, and for ever.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/13?lang=eng&id=p8#p8',
+        connection:
+          'Echoed in verse 3: "He is the same today and forever, and He will never turn away."',
+      },
+    ],
+    story: [
+      'Written by Nik Day and sung by Claire Quigley for the 2020 youth album, "He Will Never Change" became a lifeline of peace for youth around the world during a year of sudden upheaval.',
+      'Even when ground shifts and winds rage, Jesus Christ remains an unshakable mountain and rock—never out of reach when we fall to our knees.',
+    ],
+    reflectionPrompts: [
+      'When life feels unpredictable or shifting, what helps you keep your eyes on Jesus Christ?',
+      'What does it mean to you that the Savior is "never out of reach"?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'The winds of change are blowing fast and hard and strong,',
+          "but you'll make it through 'cause He'll steady you.",
+          'The savior of the world is like a mountain in the storm.',
+          'The winds may rage, but He stays the same.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "Though the ground is always shifting and you've fallen to your knees,",
+          'in the wreckage you can find Him,',
+          'He is never out of reach.',
+          "He's the rock that you can stand on when the sand is washed away.",
+          'And He will never change.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          "When you're lost in all the chaos this world can put you through,",
+          "keep your eyes on Him and He'll take you in.",
+          "Even if you're in the whirlwind, He will calm your troubled heart.",
+          "If you ask Him to He'll take care of you.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "Though the ground is always shifting and you've fallen to your knees,",
+          'in the wreckage you can find Him,',
+          'He is never out of reach.',
+          "He's the rock that you can stand on when the sand is washed away.",
+          'And He will never change.',
+          'He will never change.',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'He is the same today and forever,',
+          'and He will never turn away.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "Though the ground is always shifting and you've fallen to your knees,",
+          'in the wreckage you can find Him,',
+          'He is never out of reach.',
+          "He's the rock that you can stand on when the sand is washed away.",
+          'And He will never change.',
+          'He will never change.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'what-is-this-joy',
+    title: 'What Is This Joy',
+    subtitle: 'From the 2024 Youth Music Concert & 2026 Walk With Me Album',
+    artist: 'Strive to Be (feat. Garon Brett & Ashley Hess)',
+    album: 'Walk With Me: 2026 Youth Album',
+    year: 2024,
+    writers:
+      'Text and music: Stephen Nelson, Garon Brett, Ashley Hess, Emily Belle Freeman, Chase Walker & Grace Freeman',
+    keySignature: 'Upbeat, joyful celebration · Official audio & lyrics in Music Library',
+    tempoNote: 'Energetic, celebratory wonder in Christ',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2024 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: '6qQ_fcTMHoc',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/music/walk-with-me-2026-youth-album/what-is-this-joy-2024?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/walk-with-me-2026-youth-album/what-is-this-joy-2024?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Music Library Page',
+        url: 'https://www.churchofjesuschrist.org/study/music/walk-with-me-2026-youth-album/what-is-this-joy-2024?lang=eng',
+        instrument: 'Lyrics & Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Psalm 30:5',
+        excerpt: 'Weeping may endure for a night, but joy cometh in the morning.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/30?lang=eng&id=p5#p5',
+        connection:
+          'Echoed directly in the chorus: "I may weep at night in the shadows; when the morning comes, what is this joy?!"',
+      },
+      {
+        reference: 'John 8:6–11',
+        excerpt: 'Jesus stooped down, and with his finger wrote on the ground... Neither do I condemn thee: go, and sin no more.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/8?lang=eng&id=p6-p11#p6',
+        connection:
+          'One of the many New Testament miracles woven into the verses—"Drawing in the sand, you erased my shame."',
+      },
+      {
+        reference: '2 Nephi 2:25',
+        excerpt: 'Adam fell that men might be; and men are, that they might have joy.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng&id=p25#p25',
+        connection:
+          'A vibrant bridge straight into our 2027 "Rejoice in Christ" theme—God is good, and good is happening!',
+      },
+    ],
+    story: [
+      'Co-written with Young Women General President Emily Belle Freeman and debuted at the 2024 Festival: A Youth Concert, "What Is This Joy" bursts with New Testament miracles—touching the Savior’s hem, walking on the sea, Lazarus called from the grave, and sight restored to the blind.',
+      'It is an infectious, high-energy praise song that brings huge smiles to a room of youth and pairs wonderfully with the 2027 "Rejoice in Christ" theme.',
+    ],
+    reflectionPrompts: [
+      'Which miracle of Jesus mentioned in this song means the most to you?',
+      'Where have you noticed "something good" happening in your life because of God’s goodness?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Intro',
+        lines: ['Woah, Woah', 'What is this joy?!', 'Woah, Woah', 'What is this joy?!'],
+      },
+      {
+        section: 'Verse 1',
+        lines: [
+          'I touched a thread, and you healed me.',
+          'I took a step on the raging sea;',
+          'You broke that bread, then you filled me.',
+          'What is this feeling? Somebody, tell me!',
+          'I was in the grave, till you called my name.',
+          'Drawing in the sand, you erased my shame.',
+          'At the waters edge, until you said,',
+          '“Take up your bed,” and I took up my bed!',
+          'And something good,',
+          'Good is happening!',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'You caught me by surprise, Amazed me.',
+          'Feel it in my soul, What is this joy?!',
+          'With every breath That you give me,',
+          'Gonna shout it out, “What is this joy?!”',
+          'You fill me up with wonder, And I wonder now,',
+          'What is this joy?!',
+          'Woah, Woah, What is this joy?!',
+          'Woah, Woah, What is this joy?!',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'You took up the cross And set me free.',
+          'When the lions roared, You stood by me.',
+          'With the spit and dirt You touched my eyes;',
+          'I once was blind, Now I can see',
+          'That something good, Good is happening!',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'You caught me by surprise, Amazed me.',
+          'Feel it in my soul, What is this joy?!',
+          'With every breath That you give me,',
+          'Gonna shout it out, “What is this joy?!”',
+          'I may weep at night In the shadows;',
+          'When the morning comes, What is this joy?!',
+          "When the battle strikes And I'm surrounded,",
+          'Gonna sing it out, “What is this joy?!”',
+          'You fill me up with wonder, And I wonder now,',
+          'What is this joy?!',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'God is good, Good is happening!',
+          "You run to me When I'm far from home,",
+          "You're the morning light When the mourning comes.",
+          "You're in every breath, You're in every step,",
+          "You're the finish line, The Author with the pen.",
+          'You are my joy, You are my song,',
+          "You're the morning light When the mourning comes.",
+          "You're in every breath, You're in every step,",
+          "You're the finish line, Beginning and the End.",
+          "Savior and my Friend, You're the great I Am,",
+          'You are good. Good is happening!',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'You caught me by surprise, Amazed me.',
+          'I feel it in my soul, What is this joy?!',
+          'With every breath That you give me,',
+          'Gonna shout it out, “What is this joy?!”',
+          'I may weep at night In the shadows;',
+          'When the morning comes, What is this joy?!',
+          "When the battle strikes And I'm surrounded,",
+          'Gonna sing it out, “What is this joy?!”',
+          'You fill me up with wonder, And I wonder now,',
+          'What is this joy?!',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'look-unto-christ',
+    title: 'Look Unto Christ',
+    subtitle: '2025 Youth Theme Song',
+    artist: 'Strive to Be (feat. Halo Ray)',
+    album: 'Look Unto Christ: 2025 Youth Album',
+    year: 2025,
+    writers:
+      'Words and music by Nik Day · Arranged by Gavin McMahan, Mitch Davis & Nik Day',
+    keySignature: 'Voice & Piano, Guitar, Ukulele & Choir sheet music available',
+    tempoNote: 'Hopeful, steady focus on the Savior',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2024 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'LigiImGW4qs',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/music/look-unto-christ-2025-youth-album/look-unto-christ?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/look-unto-christ-2025-youth-album/look-unto-christ?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Sheet Music & Lyrics (Piano, Guitar, Ukulele, Choir)',
+        url: 'https://www.churchofjesuschrist.org/study/music/look-unto-christ-2025-youth-album/look-unto-christ?lang=eng',
+        instrument: 'Piano, Guitar, Ukulele & Choir',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Doctrine and Covenants 6:36',
+        excerpt: 'Look unto me in every thought; doubt not, fear not.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p36#p36',
+        connection:
+          'The 2025 youth theme scripture—inviting us to bring our doubts and fears directly to Jesus Christ.',
+      },
+      {
+        reference: 'Alma 37:47',
+        excerpt: 'Look to God and live.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=eng&id=p47#p47',
+        connection:
+          'Echoed in the chorus—"He will heal your soul and bring you back to life."',
+      },
+    ],
+    story: [
+      'Written by Nik Day and sung by Halo Ray as the 2025 youth theme song, "Look Unto Christ" offers a direct, tender invitation: when life feels heavy or doubts creep in, lift your eyes to the Son.',
+      'Youth already know and love this chorus, making it an easy, unifying favorite to sing together in any gathering.',
+    ],
+    reflectionPrompts: [
+      'What helps you lift your eyes to Jesus Christ when doubts or fears show up?',
+      'How has turning to the Savior brought peace in the middle of a struggle?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          "There's a light in the darkness.",
+          'When it all seems hard to bear,',
+          'Do not fear.',
+          'There is peace in the suffering',
+          "When we stay on the Savior's side.",
+          'He is the Light.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Look—',
+          'Look unto Christ.',
+          'He will heal your soul',
+          'and bring you back to life.',
+          'Look—',
+          'Show Him your faith,',
+          'Give Him all your doubts,',
+          "And you'll find His strength.",
+          'Look unto Christ.',
+          'Look unto Christ.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          "He's the hope in the struggle.",
+          'When it all seems more than you can take,',
+          "He'll take your pain.",
+          'He will give you the courage',
+          "When you're scared and they throw you to the night.",
+          'He is the Light.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Look—',
+          'Look unto Christ.',
+          'He will heal your soul',
+          'and bring you back to life.',
+          'Look—',
+          'Show Him your faith,',
+          'Give Him all your doubts,',
+          "And you'll find His strength.",
+          'Look unto Christ.',
+          'Look unto Christ.',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'Lift your eyes to the Son.',
+          'Hear His voice feel His love.',
+          'He will show you who you are.',
+          'Say a prayer, calm your fears.',
+          "He'll lift your soul and help you see.",
+          'Open up your heart.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'And look—',
+          'Look unto Christ.',
+          'He will heal your soul',
+          'and bring you back to life.',
+          'Look—',
+          'Show Him your faith,',
+          'Give Him all your doubts,',
+          "And you'll find His strength.",
+          'Look unto Christ.',
+          'Look unto Christ.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'witness',
+    title: 'Witness',
+    subtitle: 'From the 2023 I Can Do All Things Youth Album',
+    artist: 'Strive to Be (feat. Lola Kersey)',
+    album: 'I Can Do All Things Through Christ: 2023 Youth Album',
+    year: 2023,
+    writers:
+      'Words and music by Nik Day · Arranged by Landon Alley and Mitch Davis · Produced by Mitch Davis',
+    keySignature: 'Voice & Piano sheet music available in Gospel Library',
+    tempoNote: 'Courageous, heartfelt testimony anthem',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2022 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'XNeb6DQRS0w',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/witness?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/witness?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Official Lyrics & Sheet Music (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/manual/i-can-do-all-things-2023-youth-album/witness?lang=eng',
+        instrument: 'Piano & Voice',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Mosiah 18:9',
+        excerpt:
+          'To stand as witnesses of God at all times and in all things, and in all places that ye may be in...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=eng&id=p9#p9',
+        connection:
+          'Our baptismal covenant—sung directly in the chorus as a joyful commitment to stand as a witness of Christ’s love.',
+      },
+      {
+        reference: 'Moroni 10:32',
+        excerpt: 'Yea, come unto Christ, and be perfected in him...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/10?lang=eng&id=p32#p32',
+        connection:
+          'Reflects how Christ softens and changes our hearts so we naturally want to share His love with others.',
+      },
+    ],
+    story: [
+      'Performed by Lola Kersey on the 2023 youth album, "Witness" captures the exact spirit of Youth Testimony & Worship Events: seeing the Savior soften our hearts, feeling His love, and wanting to stand as a witness of Him at all times and in all places.',
+      'It bridges music and testimony naturally—inviting youth to share what Jesus Christ has done for them in word and in how they live.',
+    ],
+    reflectionPrompts: [
+      'How have you seen the Savior soften your heart or answer a prayer?',
+      'What is one quiet or bold way you can be a witness of Christ’s love at school or home?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'I see the waters part when I kneel down and pray.',
+          "I've seen my selfish heart soften and change.",
+          "Through all the silence I can't stay quiet.",
+          "I'll shout it out to the sky",
+          'Wherever He takes me,',
+          'Every day of my life.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will try to be like Him,',
+          'Shine a light in the darkness.',
+          "I'll be a witness",
+          'And live the way He lived',
+          'At all times and all places.',
+          "Whatever happens, I'll be",
+          'A witness of all His love,',
+          "A witness of what He's done.",
+          "I'll stand and tell everyone",
+          'In all times and all places.',
+          "I'll be a witness.",
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          "I'll raise my hand and say I've been saved by His love.",
+          'My Savior took my place, And after all He has done,',
+          "Through all the silence I won't stay quiet.",
+          "I'll shout it out to the sky",
+          'Wherever He takes me,',
+          'Every day of my life.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will try to be like Him,',
+          'Shine a light in the darkness.',
+          "I'll be a witness",
+          'And live the way He lived',
+          'At all times and all places.',
+          "Whatever happens, I'll be",
+          'A witness of all His love,',
+          "A witness of what He's done.",
+          "I'll stand and tell everyone",
+          'In all times and all places.',
+          "I'll be a witness.",
+          "I'll be a witness.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will try to be like Him,',
+          'Shine a light in the darkness.',
+          "I'll be a witness",
+          'And live the way He lived',
+          'At all times and all places.',
+          "Whatever happens, I'll be",
+          'A witness of all His love,',
+          "A witness of what He's done.",
+          "I'll stand and tell everyone",
+          'In all times and all places.',
+          "I'll be a witness.",
+          "I'll be a witness.",
+          "I'll be a witness.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'come-thou-fount-of-every-blessing',
+    title: 'Come, Thou Fount of Every Blessing',
+    subtitle: 'Hymns—For Home and Church #1001 · Classic Christian Hymn',
+    artist: 'The Tabernacle Choir at Temple Square',
+    album: 'Hymns—For Home and Church',
+    year: 1758,
+    writers:
+      'Text: Robert Robinson (1758), alt. · Music: American folk tune (Nettleton, 1813), arr. 2024',
+    keySignature: 'Piano/Vocal & Interactive Sheet Music on ChurchofJesusChrist.org',
+    tempoNote: 'Warm, heartfelt devotion and gratitude for grace',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      'Text: Public Domain (1758). Music arr. © 2024 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial Church or home use.',
+    youtubeId: 'rfu-MgXTDcM',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/come-thou-fount-of-every-blessing?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-thou-fount-of-every-blessing?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'Hymns—For Home and Church #1001 (Sheet Music & Audio)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/come-thou-fount-of-every-blessing?lang=eng',
+        instrument: 'Piano & Voice',
+      },
+      {
+        label: 'About This Hymn (Gospel Library Story)',
+        url: 'https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1001-come-thou-fount-of-every-blessing?lang=eng',
+        instrument: 'Hymn History',
+      },
+    ],
+    scriptures: [
+      {
+        reference: '1 Samuel 7:12',
+        excerpt:
+          'Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Eben-ezer, saying, Hitherto hath the Lord helped us.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=eng&id=p12#p12',
+        connection:
+          'Explains "Here I raise my Ebenezer"—a stone of help marking how faithfully the Lord has carried us to this very moment.',
+      },
+      {
+        reference: 'Alma 5:26–27',
+        excerpt:
+          'If ye have felt to sing the song of redeeming love, I would ask, can ye feel so now?',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/5?lang=eng&id=p26-p27#p26',
+        connection:
+          'Listed alongside the hymn in Hymns—For Home and Church, inviting us to tune our hearts again to redeeming love.',
+      },
+    ],
+    story: [
+      'Written in 1758 by young English pastor Robert Robinson after a life-changing conversion, "Come, Thou Fount of Every Blessing" appeared in Emma Smith’s 1841 Nauvoo hymnal and returned as Hymn #1001 in Hymns—For Home and Church.',
+      'Its honest prayer—"Prone to wander, Lord, I feel it... Here’s my heart, O take and seal it"—resonates deeply with youth and bridges Latter-day Saint and inter-faith worship effortlessly.',
+    ],
+    reflectionPrompts: [
+      'What "Ebenezer" (milestone of God’s help) can you look back on in your own life?',
+      'What does it mean to offer your heart to God and ask Him to "tune my heart to sing Thy grace"?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          "Come, Thou Fount of ev'ry blessing;",
+          'Tune my heart to sing Thy grace.',
+          'Streams of mercy, never ceasing,',
+          'Call for songs of loudest praise.',
+          'Teach me some melodious sonnet,',
+          'Sung by flaming tongues above.',
+          "Praise the mount; I'm fixed upon it:",
+          'Mount of Thy redeeming love.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'Here I raise my Ebenezer;',
+          "Hither by Thy help I'm come.",
+          'And I hope, by Thy good pleasure,',
+          'Safely to arrive at home.',
+          'Jesus sought me when a stranger,',
+          "Wand'ring from the fold of God;",
+          'He, to rescue me from danger,',
+          'Interposed His precious blood.',
+        ],
+      },
+      {
+        section: 'Verse 3',
+        lines: [
+          'Oh, to grace how great a debtor',
+          "Daily I'm constrained to be!",
+          'Let Thy goodness, like a fetter,',
+          "Bind my wand'ring heart to Thee.",
+          'Prone to wander, Lord, I feel it,',
+          'Prone to leave the God I love.',
+          "Here's my heart, O take and seal it;",
+          'Seal it for Thy courts above.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'holy-forever',
+    title: 'Holy Forever',
+    subtitle: 'From Always (2022)',
+    artist: 'Chris Tomlin',
+    album: 'Always',
+    year: 2022,
+    writers:
+      'Chris Tomlin, Brian Johnson, Jenn Johnson, Jason Ingram & Phil Wickham',
+    keySignature: 'Piano/Vocal, Guitar & Worship Band charts available via PraiseCharts',
+    tempoNote: 'Majestic, unifying anthem of eternal worship',
+    rightsStatus: 'official-link-only',
+    copyright:
+      '© 2022 Capitol CMG Paragon / Bethel Music Publishing / Phil Wickham Music. All rights reserved. Lyrics are not hosted publicly; use licensed sources or save a private device-only copy for offline Sing-Along Mode.',
+    youtubeId: 'IkHgxKemCRk',
+    officialMusicUrl: 'https://www.youtube.com/watch?v=IkHgxKemCRk',
+    officialLyricsUrl:
+      'https://www.praisecharts.com/search?q=Holy+Forever+Chris+Tomlin',
+    sheetMusicLinks: [
+      {
+        label: 'Sheet Music & Chord Charts (PraiseCharts)',
+        url: 'https://www.praisecharts.com/search?q=Holy+Forever+Chris+Tomlin',
+        instrument: 'Piano, Guitar & Vocals',
+      },
+      {
+        label: 'Official Lyric Video on YouTube',
+        url: 'https://www.youtube.com/watch?v=IkHgxKemCRk',
+        instrument: 'Official Video',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Revelation 4:8',
+        excerpt:
+          'Holy, holy, holy, Lord God Almighty, which was, and is, and is to come.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/4?lang=eng&id=p8#p8',
+        connection:
+          'The eternal song of heaven that generations join together to sing in the chorus.',
+      },
+      {
+        reference: 'Philippians 2:9–10',
+        excerpt:
+          'Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/philip/2?lang=eng&id=p9-p10#p9',
+        connection:
+          'Mirrors the verse celebrating that the name of Jesus stands above all thrones, powers, and positions.',
+      },
+    ],
+    story: [
+      'Written by Chris Tomlin, Brian & Jenn Johnson, Jason Ingram, and Phil Wickham, "Holy Forever" imagines our voices joining a thousand generations and the angels of heaven in singing the song that will never end.',
+      'Its soaring, easy-to-learn chorus makes it an unforgettable centerpiece for combined stake, multi-stake, and inter-faith youth worship nights.',
+    ],
+    reflectionPrompts: [
+      'What does it feel like to imagine singing praise alongside generations of believers past and future?',
+      'Why does the name of Jesus stand above every fear or worry we face?',
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
