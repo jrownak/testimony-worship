@@ -16,7 +16,7 @@ export const EVENTS: WorshipEvent[] = [
     summary:
       'A welcoming new-year game night for all youth in the Springdale Arkansas Stake—especially those joining the youth program for the very first time. We begin together by introducing the 2027 youth theme and singing the theme song, then keep the piano open as a casual come-and-go station throughout the evening.',
     invitation:
-      'Whether you love singing out loud, playing piano, or just sitting quietly and listening with friends, you are welcome at the piano.',
+      'Whether you love singing out loud or just sitting quietly and listening with friends, you are welcome at the piano.',
     segments: [
       {
         step: 'Part 1',

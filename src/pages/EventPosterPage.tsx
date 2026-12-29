@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import rejoiceArt from '../assets/rejoice-in-christ.jpg';
 import { QrCodeSvg } from '../components/QrCodeSvg';
 import { getEventBySlug } from '../data/events';
 import { getSongBySlug } from '../data/songs';
@@ -47,7 +48,7 @@ export function EventPosterPage() {
           <div className="section-header" style={{ marginBottom: 0 }}>
             <div>
               <p className="eyebrow">Print-Ready Station Card</p>
-              <h2>Piano Station QR Poster</h2>
+              <h2>Event QR Poster</h2>
             </div>
             <div className="btn-row">
               <Link
@@ -68,8 +69,11 @@ export function EventPosterPage() {
 
           <div className="grid-2">
             <div className="stack-sm">
-              <label htmlFor="poster-headline" style={{ fontWeight: 600, fontSize: '0.86rem' }}>
-                Station Headline
+              <label
+                htmlFor="poster-headline"
+                style={{ fontWeight: 600, fontSize: '0.86rem' }}
+              >
+                Station / Event Headline
               </label>
               <input
                 id="poster-headline"
@@ -80,7 +84,10 @@ export function EventPosterPage() {
               />
             </div>
             <div className="stack-sm">
-              <label htmlFor="poster-url" style={{ fontWeight: 600, fontSize: '0.86rem' }}>
+              <label
+                htmlFor="poster-url"
+                style={{ fontWeight: 600, fontSize: '0.86rem' }}
+              >
                 QR Code Destination URL
               </label>
               <input
@@ -95,9 +102,21 @@ export function EventPosterPage() {
         </div>
 
         {/* Printable 8.5x11 Sheet */}
-        <article className="poster-sheet" aria-label="Printable Piano Station QR Poster">
+        <article
+          className="poster-sheet"
+          aria-label="Printable Event QR Poster"
+        >
+          <div className="poster-art-strip">
+            <img
+              src={rejoiceArt}
+              alt="Golden sunrise light celebrating Rejoice in Christ"
+            />
+          </div>
+
           <div className="stack-sm" style={{ alignItems: 'center' }}>
-            <p className="eyebrow">Testimony Worship · {event.dateLabel}</p>
+            <p className="eyebrow">
+              Youth Testimony &amp; Worship Events · {event.dateLabel}
+            </p>
             <h1>{stationHeadline}</h1>
             <p className="lead" style={{ maxWidth: 520 }}>
               {event.invitation}
@@ -107,16 +126,19 @@ export function EventPosterPage() {
           <div className="poster-qr-frame">
             <QrCodeSvg
               value={qrUrl || defaultUrl}
-              size={220}
+              size={210}
               label={`Scan to open ${event.shortTitle} songbook`}
             />
           </div>
 
           <div className="stack-sm" style={{ alignItems: 'center' }}>
             <p style={{ fontWeight: 700, fontSize: '1.05rem' }}>
-              Scan to open the song list, official lyrics &amp; sheet music
+              Scan to open the song list, lyrics &amp; sheet music
             </p>
-            <p className="muted" style={{ fontSize: '0.88rem', wordBreak: 'break-all' }}>
+            <p
+              className="muted"
+              style={{ fontSize: '0.88rem', wordBreak: 'break-all' }}
+            >
               {qrUrl || defaultUrl}
             </p>
           </div>
@@ -139,7 +161,10 @@ export function EventPosterPage() {
             <p className="muted" style={{ fontSize: '0.96rem' }}>
               {songs.map((s) => s.title).join('  ·  ')}
             </p>
-            <p className="muted" style={{ fontSize: '0.84rem', marginTop: '0.5rem' }}>
+            <p
+              className="muted"
+              style={{ fontSize: '0.84rem', marginTop: '0.35rem' }}
+            >
               {event.location}
             </p>
           </div>

@@ -152,10 +152,9 @@ export function LocalLyricsDialog({
 
       <div className="tw-dialog__body">
         <p className="muted" style={{ fontSize: '0.9rem' }}>
-          To respect copyright, lyrics for this song are not hosted publicly.
-          You can paste lyrics below for personal study or a local piano-station
-          device. They are stored <strong>only in this browser’s local storage</strong>{' '}
-          and work completely offline.
+          Store a private, device-only copy of lyrics in this browser’s local
+          storage for personal study or offline worship projection. Local edits
+          stay <strong>only on this device</strong> and work without Wi-Fi.
         </p>
 
         <div className="btn-row">

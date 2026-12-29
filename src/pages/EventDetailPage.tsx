@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import rejoiceArt from '../assets/rejoice-in-christ.jpg';
 import { getEventBySlug } from '../data/events';
 import { getSongBySlug } from '../data/songs';
 import type { Song } from '../types/content';
@@ -14,8 +15,8 @@ export function EventDetailPage() {
         <div className="container container--reading stack-md">
           <h1>Event not found</h1>
           <p className="muted">
-            We couldn’t find that event page. Browse all upcoming Testimony
-            Worship gatherings below.
+            We couldn’t find that event page. Browse all upcoming Youth
+            Testimony &amp; Worship Events below.
           </p>
           <div>
             <Link to="/events" className="btn btn--primary">
@@ -43,7 +44,7 @@ export function EventDetailPage() {
             <span>{event.shortTitle}</span>
           </nav>
 
-          <div className="stack-md" style={{ maxWidth: 780 }}>
+          <div className="stack-md" style={{ maxWidth: 800 }}>
             <div className="btn-row">
               <span className="tag tag--accent">{event.settingType} Event</span>
               <span className="tag">{event.dateLabel}</span>
@@ -56,41 +57,50 @@ export function EventDetailPage() {
                 to={`/sing/event/${event.slug}`}
                 className="btn btn--primary"
               >
-                Open Sing-Along / Piano Mode
+                Open Sing-Along Mode
               </Link>
               <Link
                 to={`/events/${event.slug}/poster`}
                 className="btn btn--secondary"
               >
-                Print Piano Station QR Poster
+                Print Station QR Poster
               </Link>
             </div>
           </div>
         </div>
 
         {event.themeTitle && (
-          <div className="surface surface--warm stack-sm">
-            <p className="eyebrow">2027 Youth Theme Focus</p>
-            <h2>
-              “{event.themeTitle}”{' '}
-              {event.themeScripture && (
-                <span className="muted" style={{ fontSize: '1.1rem' }}>
-                  —{' '}
-                  {event.themeScriptureUrl ? (
-                    <a
-                      href={event.themeScriptureUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {event.themeScripture} ↗
-                    </a>
-                  ) : (
-                    event.themeScripture
-                  )}
-                </span>
-              )}
-            </h2>
-            <p className="muted">{event.invitation}</p>
+          <div className="surface surface--warm stack-md">
+            <div className="theme-banner-art">
+              <img
+                src={rejoiceArt}
+                alt="Golden morning sunrise breaking over peaceful hills celebrating the 2027 Rejoice in Christ theme"
+                className="theme-banner-art__img"
+              />
+            </div>
+            <div className="stack-sm">
+              <p className="eyebrow">2027 Youth Theme Focus</p>
+              <h2>
+                “{event.themeTitle}”{' '}
+                {event.themeScripture && (
+                  <span className="muted" style={{ fontSize: '1.1rem' }}>
+                    —{' '}
+                    {event.themeScriptureUrl ? (
+                      <a
+                        href={event.themeScriptureUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {event.themeScripture} ↗
+                      </a>
+                    ) : (
+                      event.themeScripture
+                    )}
+                  </span>
+                )}
+              </h2>
+              <p className="muted">{event.invitation}</p>
+            </div>
           </div>
         )}
 
@@ -154,21 +164,19 @@ export function EventDetailPage() {
 
                   <div className="btn-row">
                     {hasOfflineLyrics && (
-                      <span className="tag tag--sage">Offline Lyrics Ready</span>
+                      <span className="tag tag--sage">Lyrics Ready Offline</span>
                     )}
-                    <a
-                      href={song.officialLyricsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <Link
+                      to={`/sing/song/${song.slug}`}
                       className="btn btn--secondary btn--sm"
                     >
-                      Official Lyrics ↗
-                    </a>
+                      Sing Along
+                    </Link>
                     <Link
                       to={`/songs/${song.slug}`}
                       className="btn btn--soft btn--sm"
                     >
-                      Sheet Music &amp; Story
+                      Lyrics, Sheet Music &amp; Story
                     </Link>
                   </div>
                 </div>

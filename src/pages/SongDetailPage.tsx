@@ -33,10 +33,15 @@ export function SongDetailPage() {
   void revision;
   const localRaw = getLocalLyricsRaw(song.slug);
   const localSections = parseRawLyrics(localRaw);
+  const hasBundledLyrics =
+    song.rightsStatus !== 'official-link-only' &&
+    Boolean(song.bundledLyrics?.length);
   const activeSections =
-    song.rightsStatus !== 'official-link-only' && song.bundledLyrics?.length
-      ? song.bundledLyrics
-      : localSections;
+    localSections.length > 0
+      ? localSections
+      : hasBundledLyrics
+        ? song.bundledLyrics!
+        : [];
 
   return (
     <section className="section">
@@ -71,15 +76,17 @@ export function SongDetailPage() {
                 rel="noopener noreferrer"
                 className="btn btn--soft"
               >
-                Official Lyrics (ChurchofJesusChrist.org) ↗
+                Official Source (ChurchofJesusChrist.org) ↗
               </a>
-              <button
-                type="button"
-                className="btn btn--secondary"
-                onClick={() => setLyricsModalOpen(true)}
-              >
-                {localRaw ? 'Edit Offline Lyrics' : 'Add Offline Lyrics (This Device)'}
-              </button>
+              {song.rightsStatus === 'official-link-only' && (
+                <button
+                  type="button"
+                  className="btn btn--secondary"
+                  onClick={() => setLyricsModalOpen(true)}
+                >
+                  {localRaw ? 'Edit Offline Lyrics' : 'Add Offline Lyrics (This Device)'}
+                </button>
+              )}
             </div>
           </div>
         </div>
@@ -97,7 +104,7 @@ export function SongDetailPage() {
               </div>
             )}
 
-            {/* Lyrics & Offline Mode Card */}
+            {/* Lyrics Card */}
             <div className="surface stack-md">
               <div className="section-header" style={{ marginBottom: 0 }}>
                 <div>
@@ -106,9 +113,9 @@ export function SongDetailPage() {
                 </div>
                 {activeSections.length > 0 && (
                   <span className="tag tag--sage">
-                    {song.rightsStatus === 'official-link-only'
-                      ? 'Saved Offline on This Device'
-                      : 'Included'}
+                    {localSections.length > 0
+                      ? 'Custom Local Copy'
+                      : 'Available Offline'}
                   </span>
                 )}
               </div>
@@ -153,13 +160,13 @@ export function SongDetailPage() {
                 <div className="stack-md">
                   <p className="muted">
                     To respect copyright, lyrics for <strong>{song.title}</strong>{' '}
-                    are linked directly to the official Church Music Library
-                    rather than redistributed here.
+                    are linked directly to the official source rather than
+                    redistributed here.
                   </p>
                   <p className="muted" style={{ fontSize: '0.92rem' }}>
-                    Preparing a piano-station tablet or phone for offline use?
-                    You can save a private, device-only copy of the lyrics in
-                    your browser so Sing-Along Mode works even without Wi-Fi.
+                    Preparing a worship device for offline use? You can save a
+                    private, device-only copy of the lyrics in your browser so
+                    Sing-Along Mode works even without Wi-Fi.
                   </p>
                   <div className="btn-row">
                     <a
@@ -181,9 +188,7 @@ export function SongDetailPage() {
                 </div>
               )}
 
-              <p className="muted" style={{ fontSize: '0.8rem' }}>
-                {song.copyright}
-              </p>
+              <p className="copyright-notice">{song.copyright}</p>
             </div>
 
             {/* Story & Meaning */}
@@ -213,7 +218,7 @@ export function SongDetailPage() {
           <aside className="stack-lg">
             <div className="surface stack-md">
               <div>
-                <p className="eyebrow">Play Around the Piano</p>
+                <p className="eyebrow">Play &amp; Lead Music</p>
                 <h2>Sheet Music &amp; Official Links</h2>
               </div>
               {song.keySignature && (

@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import rejoiceArt from '../assets/rejoice-in-christ.jpg';
+import saviorArt from '../assets/savior-light.jpg';
 import { EVENTS } from '../data/events';
 import { SONGS } from '../data/songs';
 
@@ -9,28 +11,45 @@ export function HomePage() {
     <>
       <section className="hero">
         <div className="container">
-          <div className="hero__content">
-            <p className="eyebrow">Testimony Worship</p>
-            <h1>Gather around the piano. Learn the words. Grow in Christ.</h1>
-            <hr className="hero__divider" />
-            <p className="lead">
-              A simple, approachable series of Latter-day Saint youth worship
-              gatherings—for wards, stakes, multi-stake nights, and inter-faith
-              friends. We sing Strive to Be youth music together and at home so
-              the words take root, inviting youth to share their testimonies
-              whenever they feel ready.
-            </p>
-            <div className="btn-row">
-              <Link
-                to={`/events/${featuredEvent.slug}`}
-                className="btn btn--primary"
-              >
-                Springdale Stake Jan 2027 Event
-              </Link>
-              <Link to="/songs" className="btn btn--secondary">
-                Browse Songbook
-              </Link>
+          <div className="hero-grid">
+            <div className="hero__content">
+              <p className="eyebrow">Youth Testimony &amp; Worship Events</p>
+              <h1>Gather in music. Learn the words. Rejoice in Christ.</h1>
+              <hr className="hero__divider" />
+              <p className="lead">
+                Approachable, Christ-centered worship gatherings for Latter-day
+                Saint youth and friends—from simple, cozy evenings around a
+                piano in a ward to full-stage worship nights with bands and
+                singers across stakes or inter-faith communities. As we sing and
+                learn the words together and at home, our testimonies grow and
+                youth are warmly invited to share as they feel comfortable.
+              </p>
+              <div className="btn-row">
+                <Link
+                  to={`/events/${featuredEvent.slug}`}
+                  className="btn btn--primary"
+                >
+                  Springdale Stake Jan 2027 Event
+                </Link>
+                <Link to="/songs" className="btn btn--secondary">
+                  Browse Songbook
+                </Link>
+              </div>
             </div>
+
+            <figure className="hero-art-card">
+              <img
+                src={saviorArt}
+                alt="Painterly illustration of Jesus Christ standing in warm golden morning light with welcoming outstretched hands"
+                className="hero-art-card__img"
+              />
+              <figcaption className="hero-art-card__caption">
+                <span className="hero-art-card__quote">
+                  “Rejoice in the Lord alway: and again I say, Rejoice.”
+                </span>
+                <span>Philippians 4:4</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -70,6 +89,14 @@ export function HomePage() {
 
             {featuredEvent.themeTitle && (
               <aside className="theme-callout" aria-label="2027 Youth Theme">
+                <div className="theme-banner-art theme-banner-art--compact">
+                  <img
+                    src={rejoiceArt}
+                    alt="Radiant golden sunrise light breaking over peaceful hills celebrating the 2027 Rejoice in Christ theme"
+                    className="theme-banner-art__img"
+                    loading="lazy"
+                  />
+                </div>
                 <p className="eyebrow">2027 Youth Theme</p>
                 <h3>“{featuredEvent.themeTitle}”</h3>
                 <p className="theme-callout__quote">
@@ -89,7 +116,7 @@ export function HomePage() {
                     featuredEvent.themeScripture
                   )}
                 </p>
-                <p className="muted" style={{ fontSize: '0.9rem', marginTop: '0.25rem' }}>
+                <p className="muted" style={{ fontSize: '0.9rem' }}>
                   {featuredEvent.invitation}
                 </p>
               </aside>
@@ -110,13 +137,14 @@ export function HomePage() {
           <div className="grid-3">
             <article className="surface stack-sm">
               <span className="tag tag--accent" style={{ alignSelf: 'flex-start' }}>
-                1. Start Approachable
+                1. Start Where You Are
               </span>
-              <h3>Around the Piano</h3>
+              <h3>Intimate or Full Stage</h3>
               <p className="muted">
-                No stage pressure or polished performance required. Gather in a
-                cultural hall, chapel overflow, or game-night corner where youth
-                can listen or sing at their own comfort level.
+                Start simple with a few youth gathered around a piano, or scale
+                up to a stake or inter-faith evening with worship leaders,
+                singers, and a full band. Every setting stays warm, approachable,
+                and centered on Jesus Christ.
               </p>
             </article>
 
@@ -124,11 +152,11 @@ export function HomePage() {
               <span className="tag tag--sage" style={{ alignSelf: 'flex-start' }}>
                 2. Learn Together &amp; At Home
               </span>
-              <h3>Words, Sheet Music &amp; Scriptures</h3>
+              <h3>Lyrics, Sheet Music &amp; Scriptures</h3>
               <p className="muted">
-                Every song links directly to official Strive to Be lyrics, PDF
-                sheet music, videos, and related scriptures—plus offline
-                Sing-Along Mode for piano-station devices.
+                Every song includes lyrics (ready offline in Sing-Along Mode),
+                official PDF sheet music, videos, scriptures, and reflection
+                prompts so youth can listen and learn all week long.
               </p>
             </article>
 
@@ -138,9 +166,9 @@ export function HomePage() {
               </span>
               <h3>Invited, Never Forced</h3>
               <p className="muted">
-                As youth learn Christ-centered music week by week, the Spirit
-                testifies of truth and opens natural moments to share personal
-                witness with peers and inter-faith friends.
+                As youth sing Christ-centered music together, the Spirit
+                testifies of truth and opens natural, pressure-free moments to
+                share personal witness with peers and friends.
               </p>
             </article>
           </div>
@@ -185,7 +213,7 @@ export function HomePage() {
                     color: 'var(--accent-primary)',
                   }}
                 >
-                  Open sheet music, scriptures &amp; story →
+                  Open lyrics, sheet music &amp; story →
                 </span>
               </Link>
             ))}

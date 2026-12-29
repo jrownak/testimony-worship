@@ -1,4 +1,4 @@
-const CACHE_NAME = 'testimony-worship-v1';
+const CACHE_NAME = 'testimony-worship-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

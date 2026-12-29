@@ -55,7 +55,7 @@ export function SingAlongPage() {
     window.localStorage.setItem(STAGE_THEME_KEY, String(darkStage));
   }, [darkStage]);
 
-  // Screen Wake Lock with graceful fallback so phones/tablets stay awake by the piano
+  // Screen Wake Lock with graceful fallback so phones/tablets stay awake during worship
   useEffect(() => {
     let sentinel: WakeLockSentinelLike | null = null;
     let active = true;
@@ -119,11 +119,16 @@ export function SingAlongPage() {
   const currentSong = playlist[currentIndex] ?? SONGS[0];
   void revision;
   const localRaw = getLocalLyricsRaw(currentSong.slug);
-  const sections =
+  const localSections = parseRawLyrics(localRaw);
+  const hasBundled =
     currentSong.rightsStatus !== 'official-link-only' &&
-    currentSong.bundledLyrics?.length
-      ? currentSong.bundledLyrics
-      : parseRawLyrics(localRaw);
+    Boolean(currentSong.bundledLyrics?.length);
+  const sections =
+    localSections.length > 0
+      ? localSections
+      : hasBundled
+        ? currentSong.bundledLyrics!
+        : [];
 
   const exitPath = event
     ? `/events/${event.slug}`
@@ -188,13 +193,15 @@ export function SingAlongPage() {
             >
               {darkStage ? 'Warm Paper' : 'Stage Dark'}
             </button>
-            <button
-              type="button"
-              className="btn btn--soft btn--sm"
-              onClick={() => setLyricsModalOpen(true)}
-            >
-              {localRaw ? 'Edit Offline Lyrics' : 'Load Offline Lyrics'}
-            </button>
+            {currentSong.rightsStatus === 'official-link-only' && (
+              <button
+                type="button"
+                className="btn btn--soft btn--sm"
+                onClick={() => setLyricsModalOpen(true)}
+              >
+                {localRaw ? 'Edit Offline Lyrics' : 'Load Offline Lyrics'}
+              </button>
+            )}
           </div>
         </div>
       </header>
@@ -227,6 +234,7 @@ export function SingAlongPage() {
                 ))}
               </div>
             ))}
+            <p className="copyright-notice">{currentSong.copyright}</p>
           </div>
         ) : (
           <div className="surface stack-md">
@@ -234,9 +242,8 @@ export function SingAlongPage() {
             <p className="muted">
               No local lyrics are saved on this device for{' '}
               <strong>{currentSong.title}</strong> yet. Because this song is
-              copyrighted, lyrics are not hosted publicly—you can either open
-              the official ChurchofJesusChrist.org lyrics page or paste/import
-              them onto this device for offline piano-station projection.
+              link-only, you can open the official lyrics page or paste/import a
+              device-only copy for offline worship projection.
             </p>
             <div className="btn-row">
               <button
@@ -261,7 +268,7 @@ export function SingAlongPage() {
                   rel="noopener noreferrer"
                   className="btn btn--soft"
                 >
-                  Piano Sheet Music (PDF) ↗
+                  Sheet Music (PDF) ↗
                 </a>
               )}
             </div>
@@ -269,7 +276,10 @@ export function SingAlongPage() {
         )}
 
         {/* Reflection & Scripture Footer available offline */}
-        <section className="surface surface--warm stack-md" aria-label="Scriptures and reflection">
+        <section
+          className="surface surface--warm stack-md"
+          aria-label="Scriptures and reflection"
+        >
           <div className="stack-sm">
             <p className="eyebrow">Between Songs · Ponder &amp; Share</p>
             <h3>{currentSong.scriptures[0]?.reference}</h3>
@@ -287,7 +297,11 @@ export function SingAlongPage() {
         </section>
 
         {playlist.length > 1 && (
-          <nav className="btn-row" style={{ justifyContent: 'space-between' }} aria-label="Song navigation">
+          <nav
+            className="btn-row"
+            style={{ justifyContent: 'space-between' }}
+            aria-label="Song navigation"
+          >
             <button
               type="button"
               className="btn btn--secondary"

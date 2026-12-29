@@ -21,14 +21,13 @@ export function SongsPage() {
   return (
     <section className="section">
       <div className="container stack-lg">
-        <div className="stack-md" style={{ maxWidth: 700 }}>
+        <div className="stack-md" style={{ maxWidth: 720 }}>
           <p className="eyebrow">Songbook Library</p>
-          <h1>Music for Piano &amp; Home Study</h1>
+          <h1>Songs for Worship &amp; Home Study</h1>
           <p className="lead">
-            Explore lyrics links, official PDF sheet music, videos, scriptures,
-            and the story behind each song. Copyrighted lyrics stay on official
-            sources—or you can save device-only copies for offline Sing-Along
-            Mode.
+            Explore lyrics, official PDF sheet music, videos, scriptures, and
+            the story behind each song—ready to sing together at events or learn
+            at home, even offline.
           </p>
           <div style={{ maxWidth: 420 }}>
             <label htmlFor="song-search" className="sr-only">
@@ -47,7 +46,9 @@ export function SongsPage() {
 
         <div className="grid-2">
           {filtered.map((song) => {
-            const hasLocal = Boolean(getLocalLyricsRaw(song.slug));
+            const hasOfflineLyrics =
+              Boolean(song.bundledLyrics?.length) ||
+              Boolean(getLocalLyricsRaw(song.slug));
             return (
               <Link
                 key={song.slug}
@@ -57,8 +58,8 @@ export function SongsPage() {
                 <div className="btn-row">
                   <span className="tag tag--accent">{song.year}</span>
                   <span className="tag">{song.album}</span>
-                  {hasLocal && (
-                    <span className="tag tag--sage">Saved Offline</span>
+                  {hasOfflineLyrics && (
+                    <span className="tag tag--sage">Lyrics Ready Offline</span>
                   )}
                 </div>
                 <h2>{song.title}</h2>

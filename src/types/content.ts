@@ -1,7 +1,8 @@
 export type RightsStatus =
-  | 'official-link-only'
+  | 'church-noncommercial'
   | 'public-domain'
-  | 'licensed-permission';
+  | 'licensed-permission'
+  | 'official-link-only';
 
 export interface SheetMusicLink {
   label: string;
@@ -41,8 +42,8 @@ export interface Song {
   story: string[];
   reflectionPrompts: string[];
   /**
-   * Only populated when rightsStatus is 'public-domain' or 'licensed-permission'.
-   * Never store copyrighted lyrics here without explicit written permission.
+   * Included only for songs verified as 'church-noncommercial' (with required notice),
+   * 'public-domain', or 'licensed-permission'.
    */
   bundledLyrics?: LyricSection[];
 }

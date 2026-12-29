@@ -25,7 +25,11 @@ export function Layout({ children }: LayoutProps) {
     <div className="site-shell">
       <header className="site-header">
         <div className="container site-header__inner">
-          <Link to="/" className="brand-link" aria-label="Testimony Worship Home">
+          <Link
+            to="/"
+            className="brand-link"
+            aria-label="Youth Testimony & Worship Events Home"
+          >
             <span className="brand-mark" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                 <path
@@ -39,7 +43,7 @@ export function Layout({ children }: LayoutProps) {
                 <circle cx="17.5" cy="15.5" r="2.5" fill="currentColor" />
               </svg>
             </span>
-            <span className="brand-name">Testimony Worship</span>
+            <span className="brand-name">Youth Testimony &amp; Worship Events</span>
           </Link>
 
           <nav className="site-nav" aria-label="Primary">
@@ -73,20 +77,27 @@ export function Layout({ children }: LayoutProps) {
       <footer className="site-footer">
         <div className="container site-footer__inner">
           <div>
-            <p className="brand-name">Testimony Worship</p>
+            <p className="brand-name">Youth Testimony &amp; Worship Events</p>
             <p className="site-footer__note">
-              A local youth worship &amp; music resource for wards, stakes,
-              multi-stake, and inter-faith gatherings. Not an official website
-              of The Church of Jesus Christ of Latter-day Saints. All song
-              links, sheet music PDFs, and videos point directly to official
-              copyrighted sources.
+              A noncommercial community and youth worship resource for wards,
+              stakes, multi-stake nights, and inter-faith gatherings. Not an
+              official website of The Church of Jesus Christ of Latter-day
+              Saints. Church youth music lyrics are included strictly under
+              their incidental, noncommercial church or home use notice, and all
+              sheet music PDFs and videos link directly to official sources.
             </p>
           </div>
           <div className="btn-row">
-            <Link to="/events/springdale-jan-2027" className="btn btn--secondary btn--sm">
+            <Link
+              to="/events/springdale-jan-2027"
+              className="btn btn--secondary btn--sm"
+            >
               Springdale Jan 2027
             </Link>
-            <Link to="/sing/event/springdale-jan-2027" className="btn btn--soft btn--sm">
+            <Link
+              to="/sing/event/springdale-jan-2027"
+              className="btn btn--soft btn--sm"
+            >
               Sing-Along Mode
             </Link>
           </div>

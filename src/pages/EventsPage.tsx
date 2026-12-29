@@ -5,13 +5,14 @@ export function EventsPage() {
   return (
     <section className="section">
       <div className="container">
-        <div className="stack-md" style={{ maxWidth: 700, marginBottom: '2.25rem' }}>
+        <div className="stack-md" style={{ maxWidth: 720, marginBottom: '2.25rem' }}>
           <p className="eyebrow">Gatherings</p>
-          <h1>Testimony Worship Events</h1>
+          <h1>Youth Testimony &amp; Worship Events</h1>
           <p className="lead">
-            From casual ward piano nights and stake game-night stations to
-            multi-stake and inter-faith worship gatherings. Each event includes
-            its own setlist, Sing-Along Mode, and printable QR station card.
+            From approachable ward gatherings and stake game-night stations to
+            multi-stake and inter-faith worship nights with full bands and
+            singers. Each event includes its own songbook, offline Sing-Along
+            Mode, and printable QR card.
           </p>
         </div>
 
