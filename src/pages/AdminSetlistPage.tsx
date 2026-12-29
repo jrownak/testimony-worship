@@ -280,14 +280,10 @@ export function AdminSetlistPage() {
             ) : (
               <div className="stack-sm">
                 {selectedSongs.map((song, idx) => (
-                  <div
-                    key={song.slug}
-                    className="setlist-item"
-                    style={{ padding: '0.85rem 1rem' }}
-                  >
-                    <div className="setlist-item__left" style={{ gap: '0.75rem' }}>
+                  <div key={song.slug} className="admin-song-row">
+                    <div className="admin-song-row__info">
                       <span className="setlist-num">{idx + 1}.</span>
-                      <div className="stack-sm" style={{ gap: '0.1rem' }}>
+                      <div className="admin-song-row__text">
                         <strong style={{ fontFamily: 'var(--font-serif)', fontSize: '1.08rem' }}>
                           {song.title}
                         </strong>
@@ -297,7 +293,7 @@ export function AdminSetlistPage() {
                       </div>
                     </div>
 
-                    <div className="btn-row" style={{ gap: '0.4rem' }}>
+                    <div className="admin-song-row__actions">
                       <button
                         type="button"
                         className="btn btn--secondary btn--sm"
@@ -355,24 +351,22 @@ export function AdminSetlistPage() {
               ) : (
                 <div className="stack-sm">
                   {availableSongs.map((song) => (
-                    <div
-                      key={song.slug}
-                      className="setlist-item"
-                      style={{ padding: '0.75rem 1rem' }}
-                    >
-                      <div className="stack-sm" style={{ gap: '0.1rem' }}>
+                    <div key={song.slug} className="admin-song-row">
+                      <div className="admin-song-row__text">
                         <strong style={{ fontSize: '0.95rem' }}>{song.title}</strong>
                         <span className="muted" style={{ fontSize: '0.8rem' }}>
                           {song.artist}
                         </span>
                       </div>
-                      <button
-                        type="button"
-                        className="btn btn--primary btn--sm"
-                        onClick={() => addSong(song.slug)}
-                      >
-                        + Add
-                      </button>
+                      <div className="admin-song-row__actions">
+                        <button
+                          type="button"
+                          className="btn btn--primary btn--sm"
+                          onClick={() => addSong(song.slug)}
+                        >
+                          + Add
+                        </button>
+                      </div>
                     </div>
                   ))}
                 </div>

@@ -696,8 +696,13 @@ export const SONGS: Song[] = [
     youtubeId: 'Frobrm1t61A',
     officialMusicUrl: 'https://www.youtube.com/watch?v=Frobrm1t61A',
     officialLyricsUrl:
-      'https://www.musicnotes.com/sheetmusic/mtd.asp?ppn=MN0043188',
+      'https://tabs.ultimate-guitar.com/tab/chris-rice/go-light-your-world-chords-1732448',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/chris-rice/go-light-your-world-chords-1732448',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Licensed Sheet Music on Musicnotes',
         url: 'https://www.musicnotes.com/sheetmusic/mtd.asp?ppn=MN0043188',
@@ -769,6 +774,11 @@ export const SONGS: Song[] = [
         instrument: 'Piano, Guitar & Vocals',
       },
       {
+        label: 'Search Ultimate Guitar',
+        url: 'https://www.ultimate-guitar.com/search.php?search_type=title&value=Christy+Nockels+Wonderful',
+        instrument: 'Chords & Lyrics',
+      },
+      {
         label: 'Official Audio on YouTube',
         url: 'https://www.youtube.com/watch?v=geuADYHaTiI',
         instrument: 'Official Audio',
@@ -824,8 +834,13 @@ export const SONGS: Song[] = [
     youtubeId: 'WT45FCU7XX0',
     officialMusicUrl: 'https://www.youtube.com/watch?v=WT45FCU7XX0',
     officialLyricsUrl:
-      'https://www.praisecharts.com/songs/details/24906/already-all-i-need-sheet-music',
+      'https://tabs.ultimate-guitar.com/tab/christy-nockels/already-all-i-need-chords-1964637',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/christy-nockels/already-all-i-need-chords-1964637',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Sheet Music & Chord Charts (PraiseCharts)',
         url: 'https://www.praisecharts.com/songs/details/24906/already-all-i-need-sheet-music',
@@ -886,8 +901,13 @@ export const SONGS: Song[] = [
     youtubeId: 'ZVxeO1egZsU',
     officialMusicUrl: 'https://www.youtube.com/watch?v=ZVxeO1egZsU',
     officialLyricsUrl:
-      'https://www.praisecharts.com/search?q=Amazing+Grace+My+Chains+Are+Gone',
+      'https://tabs.ultimate-guitar.com/tab/chris-tomlin/amazing-grace-my-chains-are-gone-chords-502982',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/chris-tomlin/amazing-grace-my-chains-are-gone-chords-502982',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Sheet Music & Chord Charts (PraiseCharts)',
         url: 'https://www.praisecharts.com/search?q=Amazing+Grace+My+Chains+Are+Gone',
@@ -949,8 +969,13 @@ export const SONGS: Song[] = [
     youtubeId: 'IvSuGyJQ6oM',
     officialMusicUrl: 'https://www.youtube.com/watch?v=IvSuGyJQ6oM',
     officialLyricsUrl:
-      'https://www.praisecharts.com/search?q=Goodness+of+God+Bethel+Music',
+      'https://tabs.ultimate-guitar.com/tab/bethel-music/goodness-of-god-chords-2423013',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/bethel-music/goodness-of-god-chords-2423013',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Sheet Music & Chord Charts (PraiseCharts)',
         url: 'https://www.praisecharts.com/search?q=Goodness+of+God+Bethel+Music',
@@ -1014,8 +1039,13 @@ export const SONGS: Song[] = [
     youtubeId: 'B6fA35Ved-Y',
     officialMusicUrl: 'https://www.youtube.com/watch?v=B6fA35Ved-Y',
     officialLyricsUrl:
-      'https://www.praisecharts.com/songs/details/37201/even-if-sheet-music',
+      'https://tabs.ultimate-guitar.com/tab/mercyme/even-if-chords-1950497',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/mercyme/even-if-chords-1950497',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Sheet Music & Chord Charts (PraiseCharts)',
         url: 'https://www.praisecharts.com/songs/details/37201/even-if-sheet-music',
@@ -1904,8 +1934,13 @@ export const SONGS: Song[] = [
     youtubeId: 'IkHgxKemCRk',
     officialMusicUrl: 'https://www.youtube.com/watch?v=IkHgxKemCRk',
     officialLyricsUrl:
-      'https://www.praisecharts.com/search?q=Holy+Forever+Chris+Tomlin',
+      'https://tabs.ultimate-guitar.com/tab/chris-tomlin/holy-forever-chords-4273513',
     sheetMusicLinks: [
+      {
+        label: 'Lyrics & Chords (Ultimate Guitar)',
+        url: 'https://tabs.ultimate-guitar.com/tab/chris-tomlin/holy-forever-chords-4273513',
+        instrument: 'Chords & Lyrics',
+      },
       {
         label: 'Sheet Music & Chord Charts (PraiseCharts)',
         url: 'https://www.praisecharts.com/search?q=Holy+Forever+Chris+Tomlin',

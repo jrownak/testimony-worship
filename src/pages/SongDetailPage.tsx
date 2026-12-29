@@ -78,7 +78,9 @@ export function SongDetailPage() {
               >
                 {song.officialLyricsUrl.includes('churchofjesuschrist.org')
                   ? 'Official Source (ChurchofJesusChrist.org) ↗'
-                  : 'Licensed Sheet Music & Lyrics ↗'}
+                  : song.officialLyricsUrl.includes('ultimate-guitar.com')
+                    ? 'Lyrics & Chords (Ultimate Guitar) ↗'
+                    : 'Licensed Sheet Music & Lyrics ↗'}
               </a>
               {song.rightsStatus === 'official-link-only' && (
                 <button

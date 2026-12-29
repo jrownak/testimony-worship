@@ -253,18 +253,26 @@ export function SingAlongPage() {
                 rel="noopener noreferrer"
                 className="btn btn--secondary"
               >
-                Open Official Lyrics ↗
+                {currentSong.officialLyricsUrl.includes('ultimate-guitar.com')
+                  ? 'Lyrics & Chords (Ultimate Guitar) ↗'
+                  : 'Open Official Lyrics ↗'}
               </a>
-              {currentSong.sheetMusicLinks[0] && (
-                <a
-                  href={currentSong.sheetMusicLinks[0].url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn--soft"
-                >
-                  Sheet Music (PDF) ↗
-                </a>
-              )}
+              {(() => {
+                const secondaryLink = currentSong.sheetMusicLinks.find(
+                  (link) => link.url !== currentSong.officialLyricsUrl,
+                );
+                if (!secondaryLink) return null;
+                return (
+                  <a
+                    href={secondaryLink.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn--soft"
+                  >
+                    {secondaryLink.label} ↗
+                  </a>
+                );
+              })()}
             </div>
           </div>
         )}
