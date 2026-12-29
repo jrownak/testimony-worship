@@ -870,6 +870,198 @@ export const SONGS: Song[] = [
       'Where have you noticed the Lord’s quiet grace surrounding you this week?',
     ],
   },
+  {
+    slug: 'amazing-grace-my-chains-are-gone',
+    title: 'Amazing Grace (My Chains Are Gone)',
+    subtitle: 'Traditional Hymn & Modern Refrain',
+    artist: 'Chris Tomlin',
+    album: 'See the Morning',
+    year: 2006,
+    writers: 'John Newton (1779) · Refrain by Chris Tomlin & Louie Giglio',
+    keySignature: 'Piano/Vocal, Guitar & Choral charts available via PraiseCharts',
+    tempoNote: 'Reverent, joyful freedom in Christ',
+    rightsStatus: 'official-link-only',
+    copyright:
+      '© 2006 sixsteps Music / worshiptogether.com songs / Vamos Publishing (Capitol CMG). All rights reserved. John Newton’s traditional verses are public domain; modern refrain lyrics are not hosted publicly.',
+    youtubeId: 'ZVxeO1egZsU',
+    officialMusicUrl: 'https://www.youtube.com/watch?v=ZVxeO1egZsU',
+    officialLyricsUrl:
+      'https://www.praisecharts.com/search?q=Amazing+Grace+My+Chains+Are+Gone',
+    sheetMusicLinks: [
+      {
+        label: 'Sheet Music & Chord Charts (PraiseCharts)',
+        url: 'https://www.praisecharts.com/search?q=Amazing+Grace+My+Chains+Are+Gone',
+        instrument: 'Piano, Guitar & Vocals',
+      },
+      {
+        label: 'Official Audio on YouTube',
+        url: 'https://www.youtube.com/watch?v=ZVxeO1egZsU',
+        instrument: 'Official Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Ephesians 2:8–9',
+        excerpt: 'For by grace are ye saved through faith; and that not of yourselves: it is the gift of God.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/eph/2?lang=eng&id=p8-p9#p8',
+        connection:
+          'Celebrates the unearned, life-changing mercy of Jesus Christ that breaks every chain of guilt and fear.',
+      },
+      {
+        reference: '2 Nephi 25:23',
+        excerpt:
+          'For we know that it is by grace that we are saved, after all we can do.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/25?lang=eng&id=p23#p23',
+        connection:
+          'Reminds us that our discipleship and effort are always met and magnified by the Savior’s amazing grace.',
+      },
+      {
+        reference: 'Alma 5:7',
+        excerpt:
+          'He changed their hearts; yea, he awakened them out of a deep sleep, and they awoke unto God... and the bands of death, and the chains of hell... were loosed.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/5?lang=eng&id=p7#p7',
+        connection:
+          'Mirrors the chorus’s joyful witness: "My chains are gone, I’ve been set free."',
+      },
+    ],
+    story: [
+      'Pairing John Newton’s beloved 1779 hymn with a soaring modern chorus written by Chris Tomlin and Louie Giglio, "Amazing Grace (My Chains Are Gone)" is one of the most unifying worship songs across Christian traditions.',
+      'Youth of every background immediately recognize the melody, making it an approachable centerpiece for stake, multi-stake, and inter-faith worship nights.',
+    ],
+    reflectionPrompts: [
+      'What does God’s "unending love and amazing grace" mean to you personally?',
+      'Have you ever felt the Savior lift a heavy burden or set your heart free?',
+    ],
+  },
+  {
+    slug: 'goodness-of-god',
+    title: 'Goodness of God',
+    subtitle: 'From Victory (2019)',
+    artist: 'Bethel Music & Jenn Johnson',
+    album: 'Victory',
+    year: 2019,
+    writers: 'Jenn Johnson, Ed Cash, Jason Ingram, Ben Fielding & Brian Johnson',
+    keySignature: 'Piano/Vocal & Worship Band charts available via PraiseCharts',
+    tempoNote: 'Warm, heartfelt testimony of God’s faithfulness',
+    rightsStatus: 'official-link-only',
+    copyright:
+      '© 2018 Bethel Music Publishing / Capitol CMG / Essential Music Publishing. All rights reserved. Lyrics are not hosted publicly; use licensed sources or save a private device-only copy for offline Sing-Along Mode.',
+    youtubeId: 'IvSuGyJQ6oM',
+    officialMusicUrl: 'https://www.youtube.com/watch?v=IvSuGyJQ6oM',
+    officialLyricsUrl:
+      'https://www.praisecharts.com/search?q=Goodness+of+God+Bethel+Music',
+    sheetMusicLinks: [
+      {
+        label: 'Sheet Music & Chord Charts (PraiseCharts)',
+        url: 'https://www.praisecharts.com/search?q=Goodness+of+God+Bethel+Music',
+        instrument: 'Piano, Guitar & Vocals',
+      },
+      {
+        label: 'Official Lyric Video on YouTube',
+        url: 'https://www.youtube.com/watch?v=IvSuGyJQ6oM',
+        instrument: 'Official Video',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Psalm 23:6',
+        excerpt:
+          'Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the Lord for ever.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/23?lang=eng&id=p6#p6',
+        connection:
+          'The scriptural inspiration for the bridge—God’s goodness is not passive; it actively runs after us all our lives.',
+      },
+      {
+        reference: 'Lamentations 3:22–23',
+        excerpt:
+          'It is of the Lord’s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/3?lang=eng&id=p22-p23#p22',
+        connection:
+          'Echoes the opening verse’s quiet confidence that from the moment we wake up, God’s mercy never fails us.',
+      },
+      {
+        reference: '1 Nephi 1:20',
+        excerpt:
+          'The tender mercies of the Lord are over all those whom he hath chosen, because of their faith, to make them mighty...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=eng&id=p20#p20',
+        connection:
+          'Invites youth to look back over their own lives and recognize how faithful and good God has been.',
+      },
+    ],
+    story: [
+      'Born out of a spontaneous moment of gratitude while Jenn Johnson was singing over her family on a country road, "Goodness of God" has become a modern testimony anthem around the world.',
+      'Its simple, honest declaration—"All my life You have been faithful; all my life You have been so, so good"—naturally invites reflection and personal testimony in both quiet piano gatherings and full-room worship nights.',
+    ],
+    reflectionPrompts: [
+      'Looking back over the past year, what is one specific way you saw God’s goodness in your life?',
+      'What helps you trust God’s faithfulness even when you can’t see the whole path ahead?',
+    ],
+  },
+  {
+    slug: 'even-if-it-is-well',
+    title: 'Even If / It Is Well',
+    subtitle: 'From Lifer (2017) · Echoing “It Is Well with My Soul”',
+    artist: 'MercyMe',
+    album: 'Lifer',
+    year: 2017,
+    writers:
+      'Bart Millard, Ben Glover, Crystal Lewis, David Garcia & Tim Timmons (echoing Horatio Spafford, 1873)',
+    keySignature: 'Piano/Vocal, SATB & Band charts available via PraiseCharts',
+    tempoNote: 'Honest, steadfast faith through hard trials',
+    rightsStatus: 'official-link-only',
+    copyright:
+      '© 2017 Simpleville Music / Fair Trade Music Publishing. All rights reserved. Lyrics are not hosted publicly; use licensed sources or save a private device-only copy for offline Sing-Along Mode.',
+    youtubeId: 'B6fA35Ved-Y',
+    officialMusicUrl: 'https://www.youtube.com/watch?v=B6fA35Ved-Y',
+    officialLyricsUrl:
+      'https://www.praisecharts.com/songs/details/37201/even-if-sheet-music',
+    sheetMusicLinks: [
+      {
+        label: 'Sheet Music & Chord Charts (PraiseCharts)',
+        url: 'https://www.praisecharts.com/songs/details/37201/even-if-sheet-music',
+        instrument: 'Piano, Guitar & Vocals',
+      },
+      {
+        label: 'Official Lyric Video on YouTube',
+        url: 'https://www.youtube.com/watch?v=B6fA35Ved-Y',
+        instrument: 'Official Video',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Daniel 3:17–18',
+        excerpt:
+          'Our God whom we serve is able to deliver us from the burning fiery furnace... But if not, be it known unto thee, O king, that we will not serve thy gods...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/dan/3?lang=eng&id=p17-p18#p17',
+        connection:
+          'The Old Testament courage of Shadrach, Meshach, and Abed-nego—trusting that God can move any mountain, and choosing to stay anchored in Him even if He doesn’t.',
+      },
+      {
+        reference: 'John 14:27',
+        excerpt:
+          'Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=eng&id=p27#p27',
+        connection:
+          'Connects directly to the refrain’s tender echo of Horatio Spafford’s hymn: "It is well with my soul."',
+      },
+      {
+        reference: 'Doctrine and Covenants 122:7',
+        excerpt:
+          'Know thou, my son, that all these things shall give thee experience, and shall be for thy good.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/122?lang=eng&id=p7#p7',
+        connection:
+          'Reassures youth facing unanswered prayers or ongoing trials that God is still present, still loving, and still working for their eternal good.',
+      },
+    ],
+    story: [
+      'Written by MercyMe frontman Bart Millard out of his family’s real-life walk with chronic illness, "Even If" is deeply honest about the ache of unanswered prayers—and pairs that honesty with the timeless refrain of Horatio Spafford’s 1873 hymn, "It Is Well with My Soul."',
+      'For youth carrying quiet burdens, grief, or prayers that haven’t been answered the way they hoped, this song offers permission to be real with God while holding tightly to faith in Jesus Christ.',
+    ],
+    reflectionPrompts: [
+      'What does "even if" faith look like when a prayer isn’t answered the way you hoped?',
+      'How can Jesus bring peace ("it is well with my soul") even while a trial is still ongoing?',
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
