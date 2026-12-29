@@ -76,7 +76,9 @@ export function SongDetailPage() {
                 rel="noopener noreferrer"
                 className="btn btn--soft"
               >
-                Official Source (ChurchofJesusChrist.org) ↗
+                {song.officialLyricsUrl.includes('churchofjesuschrist.org')
+                  ? 'Official Source (ChurchofJesusChrist.org) ↗'
+                  : 'Licensed Sheet Music & Lyrics ↗'}
               </a>
               {song.rightsStatus === 'official-link-only' && (
                 <button
@@ -247,7 +249,11 @@ export function SongDetailPage() {
                   className="btn btn--soft"
                   style={{ justifyContent: 'space-between', width: '100%' }}
                 >
-                  <span>Church Music Library Page</span>
+                  <span>
+                    {song.officialMusicUrl.includes('churchofjesuschrist.org')
+                      ? 'Church Music Library Page'
+                      : 'Official Audio / Video'}
+                  </span>
                   <span aria-hidden="true">↗</span>
                 </a>
               </div>

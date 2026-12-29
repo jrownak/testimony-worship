@@ -188,7 +188,7 @@ export function HomePage() {
           </div>
 
           <div className="grid-2">
-            {SONGS.map((song) => (
+            {SONGS.slice(0, 4).map((song) => (
               <Link
                 key={song.slug}
                 to={`/songs/${song.slug}`}

@@ -30,12 +30,30 @@ export const EVENTS: WorshipEvent[] = [
         title: 'Game Night Piano Station (Come & Go)',
         description:
           'During the game rotations around the stake center, one station stays warm and unhurried around the piano. Youth can drop in anytime between games to listen, request a favorite Strive to Be song, follow along on their phones, or sing together.',
-        featuredSongSlugs: ['rejoice-in-christ', 'your-presence'],
+        featuredSongSlugs: [
+          'rejoice-in-christ',
+          'your-presence',
+          'how-is-it-done',
+          'i-can-do-all-things',
+          'beautiful-savior',
+          'go-light-your-world',
+          'wonderful',
+          'already-all-i-need',
+        ],
       },
     ],
-    songSlugs: ['rejoice-in-christ', 'your-presence'],
+    songSlugs: [
+      'rejoice-in-christ',
+      'your-presence',
+      'how-is-it-done',
+      'i-can-do-all-things',
+      'beautiful-savior',
+      'go-light-your-world',
+      'wonderful',
+      'already-all-i-need',
+    ],
     stationNote:
-      'Song list is growing! Additional Strive to Be favorites will be added here ahead of the event so youth can listen and learn them at home.',
+      'Listen and learn these songs at home ahead of the evening! Church youth songs and Beautiful Savior include full offline lyrics right here, and third-party worship songs link to official audio and sheet music.',
   },
 ];
 
