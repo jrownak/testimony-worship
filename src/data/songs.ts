@@ -1979,6 +1979,125 @@ export const SONGS: Song[] = [
       'Why does the name of Jesus stand above every fear or worry we face?',
     ],
   },
+  {
+    slug: 'peace-in-me',
+    title: 'Peace In Me',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Makeilah Law)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers: 'Words and music by Emily Bea · Produced by Todd Tran',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Tender, reassuring whisper of peace from the Savior',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'Qe8T-E2JgDc',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/peace-in-me-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/peace-in-me-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/peace-in-me-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/peace-in-me-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+      {
+        label: 'Listen on Apple Music',
+        url: 'https://music.apple.com/us/album/peace-in-me-feat-makeilah-law/6820143387?i=6820143406',
+        instrument: 'Official Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Doctrine and Covenants 19:23',
+        excerpt:
+          'Learn of me, and listen to my words; walk in the meekness of my Spirit, and you shall have peace in me.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=eng&id=p23#p23',
+        connection:
+          'Directly echoes the Savior’s promise in the title and chorus—that steady, lasting peace is found in Him.',
+      },
+      {
+        reference: 'Psalm 46:10',
+        excerpt: 'Be still, and know that I am God...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/46?lang=eng&id=p10#p10',
+        connection:
+          'Mirrors the chorus’s tender invitation: "Be still, steady your heart. I am with you. Find rest in My arms."',
+      },
+      {
+        reference: 'Alma 7:11–12',
+        excerpt:
+          'And he shall go forth, suffering pains and afflictions and temptations of every kind... that he may know according to the flesh how to succor his people...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/7?lang=eng&id=p11-p12#p11',
+        connection:
+          'Testifies that because Jesus bled in the garden and died on the cross, He personally knows our pain and offers us peace.',
+      },
+    ],
+    story: [
+      'Featured on the 2027 "Rejoice in Christ" Youth Album and sung by Makeilah Law (written by Emily Bea, produced by Todd Tran), "Peace In Me" captures an intimate conversation between a youth wrestling with loud doubts and questions and a Savior who answers with gentle reassurance.',
+      'Its quiet, heartfelt chorus—"Be still, steady your heart. I am with you. Find rest in My arms"—makes it an ideal reflective centerpiece for stake and ward testimony gatherings.',
+    ],
+    reflectionPrompts: [
+      'When doubts or questions feel loud, what helps you hear the Savior’s quiet reassurance?',
+      'What does it mean to you that Jesus knows your pain personally and invites you to find peace in Him?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'I trust You, Lord, so help me to see.',
+          'I need Your hand and Your mercy.',
+          'When all of my doubts and questions feel loud,',
+          'I hear You whispering:',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Be still, steady your heart.',
+          'I am with you. Find rest in My arms.',
+          'Oh remember, in times when it feels hard to see,',
+          'I bled in the garden so you could find peace in Me.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'I trust You, Lord, and I know the plan',
+          'Is better than I could ever imagine.',
+          "So I'll lay it all down at Your feet",
+          "And I'll hear You whispering:",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Be still, steady your heart.',
+          'I am with you. Find rest in My arms.',
+          'Oh remember, in times when it feels hard to see,',
+          'I bled in the garden so you could find peace in Me.',
+        ],
+      },
+      {
+        section: 'Final Chorus',
+        lines: [
+          'Be still, steady your heart.',
+          'I am with you, find rest in My arms.',
+          'Oh remember, in times when it feels hard to see,',
+          'I bled in the garden',
+          'And died on a cross',
+          'And I know your pain.',
+          'So you can find peace in Me.',
+        ],
+      },
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
