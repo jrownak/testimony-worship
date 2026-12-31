@@ -2256,6 +2256,159 @@ export const SONGS: Song[] = [
       },
     ],
   },
+  {
+    slug: 'known',
+    title: 'Known',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Casper Rain)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Emily Bea · Produced by Brydon Brett, Garon Brett & Cayson Renshaw',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Uplifting, heartfelt assurance of being known and loved by Christ',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'Cus5ncHQcfM',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/known-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/known-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/known-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/known-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+      {
+        label: 'Listen on Apple Music',
+        url: 'https://music.apple.com/us/album/known-feat-casper-rain/6820143387?i=6820143402',
+        instrument: 'Official Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Isaiah 49:16',
+        excerpt: 'Behold, I have graven thee upon the palms of my hands...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/49?lang=eng&id=p16#p16',
+        connection:
+          'Directly inspires the soaring bridge: "With the marks in Your hands, Lord, You know who I am."',
+      },
+      {
+        reference: '2 Nephi 31:20',
+        excerpt:
+          'Wherefore, ye must press forward with a steadfastness in Christ, having a perfect brightness of hope, and a love of God and of all men.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=eng&id=p20#p20',
+        connection:
+          'Echoed in the chorus’s promise of "a love never failing, a brightness of hope in my soul."',
+      },
+      {
+        reference: '1 John 4:19',
+        excerpt: 'We love him, because he first loved us.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-jn/4?lang=eng&id=p19#p19',
+        connection:
+          'Reminds youth who struggle with self-worth that before we ever doubt ourselves, Christ loved us first.',
+      },
+    ],
+    story: [
+      'Track 4 on the 2027 "Rejoice in Christ" Youth Album and performed by Casper Rain (written by Emily Bea), "Known" celebrates the deeply personal truth that Jesus Christ knows each of us by name—through both our doubts and our brightest moments.',
+      'Its unforgettable bridge ("With the marks in Your hands, Lord, You know who I am. I will trust in You. I will walk with You") builds into a joyful, unifying refrain for youth worship nights.',
+    ],
+    reflectionPrompts: [
+      'When have you felt that Heavenly Father and Jesus Christ truly know you by name?',
+      'What gives you "a brightness of hope" when you feel unseen or question your worth?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'Known by my name,',
+          'By Your hands I was made.',
+          'And I might question worth,',
+          'but still I know, You loved me first.',
+          "So I'll praise all Your goodness and glory",
+          "'Cause I know, in Your arms, Lord, You hold me.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Through all of my doubt,',
+          'You hear me out with a love never failing,',
+          'A brightness of hope in my soul.',
+          'Speak truth in the dark,',
+          'You fill up my heart with a purpose and promise',
+          "That I'm never walking alone.",
+          "So until I'm home,",
+          "How great it is I'm known.",
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'Known all my life, good and bad,',
+          'Yet, You stay kind.',
+          'While others come and leave,',
+          'like the lamb, You rescue me.',
+          "So I'll praise all Your goodness and glory",
+          "'Cause I know, in Your arms, Lord, You hold me.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Through all of my doubt,',
+          'You hear me out with a love never failing,',
+          'A brightness of hope in my soul.',
+          'Speak truth in the dark,',
+          'You fill up my heart with a purpose and promise',
+          "That I'm never walking alone.",
+          "So until I'm home,",
+          "How great it is I'm known.",
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'With the marks in Your hands,',
+          'Lord, You know who I am.',
+          'I will trust in You.',
+          'I will walk with You.',
+          'With the marks in Your hands,',
+          'Lord, You know who I am.',
+          'I will trust in You.',
+          'I will walk with You.',
+          'With the marks in Your hands,',
+          'Lord, You know who I am.',
+          'I will trust in You.',
+          'I will walk with You.',
+          'With the marks in Your hands,',
+          'Lord, You know who I am.',
+          'I will trust in You.',
+          'I will walk with You.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Through all of my doubt,',
+          'You hear me out with a love never failing,',
+          'A brightness of hope in my soul.',
+          'Speak truth in the dark,',
+          'You fill up my heart with a purpose and promise',
+          "That I'm never walking alone.",
+          "So until I'm home,",
+          "How great it is I'm known.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
