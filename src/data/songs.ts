@@ -2553,6 +2553,429 @@ export const SONGS: Song[] = [
       },
     ],
   },
+  {
+    slug: 'how-you-love-me',
+    title: 'How You Love Me',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Kalea Marler)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Connor Austin, Aaron Ellsworth, Paige Fish, and Todd Tran · Produced by Todd Tran',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Warm, trusting gratitude for the Savior’s constant love',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: '6c_nUYo-hu0',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/how-you-love-me-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/how-you-love-me-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/how-you-love-me-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/how-you-love-me-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Romans 8:38–39',
+        excerpt:
+          'Neither death, nor life... nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/8?lang=eng&id=p38-p39#p38',
+        connection:
+          'Echoes the song’s quiet wonder at a love that holds steady through waiting, storms, and moments of doubt.',
+      },
+      {
+        reference: 'Isaiah 43:1',
+        excerpt:
+          'Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/43?lang=eng&id=p1#p1',
+        connection:
+          'Mirrors the chorus: "You know me by name. You fill the space. Oh, how You love me."',
+      },
+      {
+        reference: '2 Corinthians 5:17',
+        excerpt:
+          'Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/5?lang=eng&id=p17#p17',
+        connection:
+          'Connects to the prayer to be made new again through the healing, freeing love of Jesus Christ.',
+      },
+    ],
+    story: [
+      'Track 3 on the 2027 "Rejoice in Christ" Youth Album and sung by Kalea Marler, "How You Love Me" speaks to those moments when doubts creep in like rainclouds—and answers them with wonder at how personally the Savior knows, heals, leads, and frees us.',
+      'Its repeating bridge ("Love me, heal me, see me... Hear me, lead me, You free me") builds into a tender, whole-room declaration of love back to the Savior.',
+    ],
+    reflectionPrompts: [
+      'Which of those words—"love me, heal me, see me, hear me, lead me, free me"—do you need most from the Savior this week?',
+      'How has God’s love helped you trust His plan during a season of waiting?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'In a moment',
+          'When my doubts start creeping in,',
+          'Taking over',
+          'Like clouds that bring the rain.',
+          'In a moment',
+          "Have I lost the me I've been?",
+          'Lord, help me.',
+          "I'm trusting in Your care.",
+          "I'm scared but I have no doubt that You're there.",
+          'The way You love is beautiful and rare.',
+          "I'm a diamond in Your sky.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'You know me by name.',
+          'You fill the space.',
+          'Oh, how You love me.',
+          'Make me new again.',
+          'I trust Your plan.',
+          "'Cause I know that You love me.",
+          'Love me. Love me. Love me.',
+          "I don't understand how You",
+          'Love me. Love me. Love me.',
+          "I don't understand.",
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'I will trust You in the waiting and the storm.',
+          "I will love You when I'm broken and alone.",
+          'I will follow, O Creator of my soul.',
+          'Lord, guide me.',
+          "I'm trusting in Your care.",
+          "I'm scared but I have no doubt that You're there.",
+          'The way You love is beautiful and rare.',
+          "I'm a diamond in Your sky.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'You know me by name.',
+          'You fill the space.',
+          'Oh, how You love me.',
+          'Make me new again.',
+          'I trust Your plan.',
+          "'Cause I know that You love me.",
+          'Love me. Love me. Love me.',
+          "I don't understand how You",
+          'Love me. Love me. Love me.',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          "Oh, I'll always love how You",
+          'Love me, Heal me, See me.',
+          "Yes, I'll always love how You",
+          'Hear me, Lead me. You free me.',
+          "Oh, I'll always love how You",
+          'Love me, Heal me. You see me.',
+          "Yes, I'll always love how You",
+          'Hear me. You lead me. You free me.',
+        ],
+      },
+      {
+        section: 'Outro Chorus',
+        lines: [
+          "Oh, I'll always love how You",
+          'Love me. Love me. You love me.',
+          "Yes, I'll always love how You",
+          'Love me. You love me. You love me.',
+          "Oh, I'll always love You.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'one-in-a-million',
+    title: 'One in a Million',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Zoey Blackburn)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Ashley Hess & Ysabelle Cuevas · Produced by Brydon Brett & Austin Armstrong',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Confident, heartfelt witness of divine identity and worth',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'PuxDgQaz4F0',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/one-in-a-million-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/one-in-a-million-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/one-in-a-million-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/one-in-a-million-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Psalm 139:14',
+        excerpt:
+          'I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/139?lang=eng&id=p14#p14',
+        connection:
+          'Directly quoted in the chorus: "I am fearfully and wonderfully made. And the Maker makes no mistakes."',
+      },
+      {
+        reference: 'Doctrine and Covenants 18:10',
+        excerpt: 'Remember the worth of souls is great in the sight of God.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18?lang=eng&id=p10#p10',
+        connection:
+          'Reinforces the song’s central witness that the King of all Creation knows every scar and sees each of us as a work of art.',
+      },
+      {
+        reference: 'Luke 15:4',
+        excerpt:
+          'What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine... and go after that which is lost, until he find it?',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/luke/15?lang=eng&id=p4#p4',
+        connection:
+          'Echoed in the opening verse: "You’d leave the million to come for my heart."',
+      },
+    ],
+    story: [
+      'Track 5 on the 2027 "Rejoice in Christ" Youth Album, written by Ashley Hess and Ysabelle Cuevas and performed by Zoey Blackburn, "One in a Million" celebrates divine identity—reminding youth that the Creator of oceans and stars looks at each of us and calls us a work of art.',
+      'Its joyful refrain ("And the Maker makes no mistakes") and closing prayer ("So help me live the life You lead, so they see You when they see me") invite both deep self-worth and Christlike discipleship.',
+    ],
+    reflectionPrompts: [
+      'What changes in your daily life when you truly believe "the Maker makes no mistakes" about you?',
+      'How can we live in a way that helps others "see Him when they see us"?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'One in a million,',
+          'You know every scar,',
+          "But you'd leave the million",
+          'To come for my heart.',
+          'More than a painting to a painter,',
+          'More than a writer to His page,',
+          'More than a flower to a gardener,',
+          'I know who I am because You say.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "I'm a daughter to the Father",
+          'And the King of all Creation.',
+          'All the mountains bow before You',
+          'And the rocks cry out Your name.',
+          'And You call them good but look at me and say',
+          'I am fearfully and wonderfully made.',
+          'And the Maker makes no mistakes.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'You made every ocean.',
+          'You know every star.',
+          'My Father has mansions,',
+          'But still only wants my heart.',
+          "'Cause to You I'm more than just a stranger.",
+          'There in the garden You felt my pain.',
+          'Chosen and called for something greater,',
+          'I give You my life to take Your name.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "I'm a daughter to the Father",
+          'And the King of all Creation.',
+          'All the mountains bow before You',
+          'And the rocks cry out Your name.',
+          'And You call them good but look at me and say',
+          'I am fearfully and wonderfully made.',
+          'And the Maker makes no mistakes.',
+          'And the Maker makes no mistakes.',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'You know my heart and every thought',
+          'And, still, You see a work of art.',
+          "So I'll believe that the Maker makes no mistakes.",
+          'You know my heart and every thought',
+          'And, still, You see a work of art.',
+          "So I'll believe that the Maker makes no mistakes.",
+          'So help me live the life You lead,',
+          'So they see You when they see me,',
+          "'Cause I believe that the Maker makes no mistakes.",
+          'So help me live the life You lead,',
+          'So they see You when they see me,',
+          "'Cause I believe that the Maker makes no mistakes.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "I'm a daughter to the Father",
+          'And the King of all Creation.',
+          'All the mountains bow before You',
+          'And the rocks cry out Your name.',
+          'And You call them good but look at me and say',
+          'I am fearfully and wonderfully made.',
+          'And the Maker makes no mistakes.',
+          'And the Maker makes no mistakes.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'when-he-calls',
+    title: 'When He Calls',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Jay Phung)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Connor Austin, Heber Matute, and Pearce Morris · Produced by Todd Tran & Brydon Brett',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Energetic, wholehearted commitment to serve and build His kingdom',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'K-20FG37beg',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/when-he-calls-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/when-he-calls-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/when-he-calls-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/when-he-calls-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Doctrine and Covenants 4:2',
+        excerpt:
+          'Therefore, O ye that embark in the service of God, see that ye serve him with all your heart, might, mind and strength...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4?lang=eng&id=p2#p2',
+        connection:
+          'Directly echoed in the chorus: "With my heart, and my mind, and my might, I will love with my all."',
+      },
+      {
+        reference: 'Isaiah 6:8',
+        excerpt:
+          'Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/6?lang=eng&id=p8#p8',
+        connection:
+          'Captures the willing, ready spirit of answering whenever and wherever the Savior calls.',
+      },
+      {
+        reference: 'Doctrine and Covenants 64:34',
+        excerpt: 'Behold, the Lord requireth the heart and a willing mind.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/64?lang=eng&id=p34#p34',
+        connection:
+          'Reassures youth that God doesn’t expect perfection—He lifts us when we fall as we offer Him a willing heart.',
+      },
+    ],
+    story: [
+      'Track 7 on the 2027 "Rejoice in Christ" Youth Album, co-written by Connor Austin, Heber Matute, and Pearce Morris and sung by Jay Phung, "When He Calls" is an upbeat anthem of discipleship, service, and readiness.',
+      'Its honest reassurance—"Yeah I know that He lifts me when I fall, so I can be ready when He calls"—encourages youth that building God’s kingdom isn’t about never stumbling, but about getting back up with His grace and saying yes to Him.',
+    ],
+    reflectionPrompts: [
+      'What is one small way you feel the Lord calling you to serve or love someone right now?',
+      'How does knowing "He lifts me when I fall" give you courage to say yes to His invitations?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'Trusted with power,',
+          'Led by His grace.',
+          'Called to be higher,',
+          'To live in His ways.',
+          'So I will go, wherever He needs.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will be willing when He calls, when He calls.',
+          "I will build up His kingdom, 'cause He knows. I know that He knows,",
+          'With my heart, and my mind, and my might, I will love with my all, with my all.',
+          'Yeah I know that He lifts me when I fall, so I can be ready when He calls.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          "I'll live my purpose,",
+          'Serving with faith.',
+          'Be more like Jesus,',
+          'Trying each day.',
+          'Then I will see, the way that He sees me.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will be willing when He calls, when He calls.',
+          "I will build up His kingdom, 'cause He knows. I know that He knows,",
+          'With my heart, and my mind, and my might, I will love with my all, with my all.',
+          'Yeah I know that He lifts me when I fall, so I can be ready when He calls.',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'Oooh, oooh',
+          'I will be ready when He calls.',
+          'Oooh, oooh',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'I will be willing when He calls.',
+          "I will build up His kingdom, 'cause He knows. I know that He knows,",
+          'With my heart, and my mind, and my might, I will love with my all, with my all.',
+          'Yeah I know that He lifts me when I fall, so I can be ready when He calls.',
+          'Oooh, oooh',
+          'I will be ready when He calls.',
+          'Oooh, oooh',
+          'I will be ready when He calls.',
+        ],
+      },
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
