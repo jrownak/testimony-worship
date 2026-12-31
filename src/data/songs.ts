@@ -2098,6 +2098,164 @@ export const SONGS: Song[] = [
       },
     ],
   },
+  {
+    slug: 'help-me-believe',
+    title: 'Help Me Believe',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Pearce Morris)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Mina Brett, Aaron Ellsworth, Ashley Hess, Ben Olsen, and Todd Tran · Produced by Todd Tran',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Honest, soulful prayer for growing faith',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'Qmm_FuJCVmI',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/help-me-believe-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/help-me-believe-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/help-me-believe-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/help-me-believe-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+      {
+        label: 'Listen on Apple Music',
+        url: 'https://music.apple.com/us/album/help-me-believe-feat-pearce-morris/6820143387?i=6820143395',
+        instrument: 'Official Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Mark 9:24',
+        excerpt:
+          'And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=eng&id=p24#p24',
+        connection:
+          'The direct scriptural plea echoed in the soaring bridge: "Lord, can You help my unbelief?"',
+      },
+      {
+        reference: 'Alma 32:27',
+        excerpt:
+          'Even if ye can no more than desire to believe, let this desire work in you, even until ye believe in a manner that ye can give place for a portion of my words.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng&id=p27#p27',
+        connection:
+          'Reassures youth who have never seen dramatic scripture miracles that simply wanting to believe ("I wanna believe. Help me believe.") is already real faith.',
+      },
+      {
+        reference: 'John 20:29',
+        excerpt:
+          'Jesus saith unto him, Thomas, because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=eng&id=p29#p29',
+        connection:
+          'Celebrates quiet, everyday discipleship when we choose to trust Christ even without seeing angels or parted seas.',
+      },
+    ],
+    story: [
+      'Track 2 on the 2027 "Rejoice in Christ" Youth Album and sung by Pearce Morris (who also duets on "Your Presence"), "Help Me Believe" speaks straight to the heart of young people who love the scripture stories yet wonder how to build their own living testimony without dramatic miracles.',
+      'Its honest, building chorus and gospel-choir bridge turn Mark 9:24—"Lord, can You help my unbelief?"—into a shared prayer that welcomes every youth, wherever they are on their journey of faith.',
+    ],
+    reflectionPrompts: [
+      'Why is "I wanna believe—help me believe" such a powerful and honest prayer?',
+      'What small, everyday moments have helped your faith grow even without dramatic miracles?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          "I've read stories",
+          'That You made a blind man see.',
+          'Is it true that',
+          "You're the One who walks the seas?",
+          'Someone told me',
+          'That You set the captives free.',
+          "I've been wondering,",
+          'Could You do the same for me?',
+          'Could You do the same?',
+          "You'll speak to the mountain",
+          'And it will move.',
+          'You took up the cross',
+          'And You rose from the tomb.',
+          "I'm stuck in the valley",
+          'Searching for truth.',
+          'I need You.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "I've never seen an angel fly",
+          'Or witnessed a man come back to life,',
+          'Walked on the floor of oceans dry,',
+          'But I wanna believe. Help me believe.',
+          'Never been thrown into a fire',
+          'Or been alone in a den of lions.',
+          'Never been asked to face a giant',
+          'But I wanna believe. Help me believe.',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          "I've been hoping",
+          "That You'll wipe my tears away",
+          "'Cause I've been feeling",
+          'Overwhelmed and so afraid.',
+          "I've been praying",
+          'For the strength to find my way',
+          "'Cause I've been wanting",
+          'To believe You when',
+          'You say that through faith',
+          'You can heal all my wounds,',
+          "That You've felt my pain",
+          'From the cup that You took.',
+          'Help me to see things',
+          'From Your point of view.',
+          'I need You.',
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          "I've never seen an angel fly",
+          'Or witnessed a man come back to life,',
+          'Walked on the floor of oceans dry,',
+          'But I wanna believe. Help me believe.',
+          'Never been thrown into a fire',
+          'Or been alone in a den of lions.',
+          'Never been asked to face a giant',
+          'But I wanna believe. Help me believe.',
+        ],
+      },
+      {
+        section: 'Bridge & Outro',
+        lines: [
+          '(Lead) Help me believe.',
+          '(Second Lead) Help me believe. Can You help me?',
+          '(Lead) Help me believe.',
+          '(Second Lead) Can You help me? Help my unbelief.',
+          '(Lead and Choir) Lord, can You help my unbelief?',
+          '(Second Lead) Can You help my unbelief?',
+          '(Lead and Choir) Lord, can You help my unbelief?',
+          '(Second Lead) I need You to help my unbelief.',
+          '(Lead and Choir) Lord, can You help my unbelief?',
+          '(Second Lead) Oh, can You help me?',
+          '(Lead and Choir) Lord, can You help my unbelief?',
+          '(Lead) I know You can help me.',
+          '(Lead) Would You help my unbelief?',
+        ],
+      },
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
