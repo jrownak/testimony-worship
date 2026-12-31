@@ -2409,6 +2409,150 @@ export const SONGS: Song[] = [
       },
     ],
   },
+  {
+    slug: 'come-find-your-shelter',
+    title: 'Come Find Your Shelter',
+    subtitle: 'From the 2027 Rejoice in Christ Youth Album',
+    artist: 'Strive to Be (feat. Rob Michelson & Alayna Thompson)',
+    album: 'Rejoice in Christ: 2027 Youth Album',
+    year: 2026,
+    writers:
+      'Words and music by Connor Austin & Michael Van Wagoner · Produced by Mykyl',
+    keySignature: 'PDF Sheet Music & Vocal/Accompaniment audio available on ChurchofJesusChrist.org',
+    tempoNote: 'Welcoming, joyful invitation to gather and rejoice in Christ',
+    rightsStatus: 'church-noncommercial',
+    copyright:
+      '© 2026 by Intellectual Reserve, Inc. All rights reserved. This song may be copied for incidental, noncommercial church or home use. This notice must be included on each copy made.',
+    youtubeId: 'LOi6MUnB23g',
+    officialMusicUrl:
+      'https://www.churchofjesuschrist.org/media/music/songs/come-find-your-shelter-2027?lang=eng',
+    officialLyricsUrl:
+      'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/come-find-your-shelter-2027?lang=eng',
+    sheetMusicLinks: [
+      {
+        label: 'PDF Sheet Music & Audio (Church Music Library)',
+        url: 'https://www.churchofjesuschrist.org/media/music/songs/come-find-your-shelter-2027?lang=eng',
+        instrument: 'Piano, Voice & Audio',
+      },
+      {
+        label: 'Official Lyrics Page (Gospel Library)',
+        url: 'https://www.churchofjesuschrist.org/study/music/rejoice-in-christ-2027-youth-album/come-find-your-shelter-2027?lang=eng',
+        instrument: 'Lyrics & PDF',
+      },
+      {
+        label: 'Listen on Apple Music',
+        url: 'https://music.apple.com/us/album/come-find-your-shelter-feat-alayna-thompson-rob-michelson/6820143387?i=6820143668',
+        instrument: 'Official Audio',
+      },
+    ],
+    scriptures: [
+      {
+        reference: 'Matthew 11:28–30',
+        excerpt:
+          'Come unto me, all ye that labour and are heavy laden, and I will give you rest.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=eng&id=p28-p30#p28',
+        connection:
+          'The Savior’s open-arms invitation echoed in the chorus: "Come to the Savior and you’ll find relief."',
+      },
+      {
+        reference: 'Psalm 46:1',
+        excerpt:
+          'God is our refuge and strength, a very present help in trouble.',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/46?lang=eng&id=p1#p1',
+        connection:
+          'Testifies that in the Father’s house and in Jesus Christ, our souls find real shelter, peace, and light.',
+      },
+      {
+        reference: 'Doctrine and Covenants 115:6',
+        excerpt:
+          'That the gathering together upon the land of Zion, and upon her stakes, may be for a defense, and for a refuge from the storm...',
+        url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/115?lang=eng&id=p6#p6',
+        connection:
+          'Celebrates the strength and joy of gathering together with fellow believers to worship and rejoice in Christ.',
+      },
+    ],
+    story: [
+      'Track 8 on the 2027 "Rejoice in Christ" Youth Album—written by Connor Austin and Michael Van Wagoner and sung as a duet by Rob Michelson and Alayna Thompson—"Come Find Your Shelter" celebrates the peace and belonging found in the house of the Lord and in gathering together in His name.',
+      'Its joyful invitation ("Here together we stand, see His love all around... Take all your heartache, trade it for light, and rejoice in Christ!") makes it an effortless opener or closing anthem for stake and multi-ward youth worship nights.',
+    ],
+    reflectionPrompts: [
+      'Where do you feel the greatest sense of peace, shelter, and belonging in your discipleship?',
+      'How does gathering with friends to worship help you trade heartache for light?',
+    ],
+    bundledLyrics: [
+      {
+        section: 'Verse 1',
+        lines: [
+          'Here together we stand,',
+          'See His love all around.',
+          "There's no better feeling.",
+          'As we gather, we share',
+          "In the joy that we've found,",
+          "Truth that He's revealing.",
+          'When you want to seek Him out,',
+          'Want to feel the hope abound,',
+          "Step into the Father's house and",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Come find your shelter.',
+          'Come find your peace.',
+          'Come to the place',
+          'Where your soul finds relief.',
+          'Take all your heartache,',
+          'Trade it for light',
+          'And rejoice in Christ!',
+        ],
+      },
+      {
+        section: 'Verse 2',
+        lines: [
+          'Open doors, open arms,',
+          'See the beauty inside.',
+          'Come and know His promise.',
+          'We can know who we are.',
+          'When we seek we will find,',
+          "See it through the Father's eyes.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Come find your shelter.',
+          'Come find your peace.',
+          'Come to the place',
+          'Where your soul finds relief.',
+          'Take all your heartache,',
+          'Trade it for light',
+          'And rejoice in Christ!',
+        ],
+      },
+      {
+        section: 'Bridge',
+        lines: [
+          'Come find your shelter.',
+          'Come find your peace.',
+          'Come to the Savior',
+          "And you'll find relief.",
+        ],
+      },
+      {
+        section: 'Chorus',
+        lines: [
+          'Come find your shelter.',
+          'Come find your peace.',
+          'Come to the place',
+          'Where your soul finds relief.',
+          'Take all your heartache,',
+          'Trade it for light',
+          'And rejoice in Christ!',
+          'And rejoice in Christ!',
+        ],
+      },
+    ],
+  },
 ];
 
 export function getSongBySlug(slug: string): Song | undefined {
